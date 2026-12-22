@@ -1,0 +1,10 @@
+# checks: pip install -r requirements-dev.txt
+-r requirements.txt
+mypy==2.5.0
+ruff==0.17.8
+bandit==1.9.4
+pip-audit==2.10.1
+pre-commit==4.7.0
+detect-secrets==1.5.0
+pandas-stubs==3.1.2.261202
+types-PyYAML==6.0.12.20261220

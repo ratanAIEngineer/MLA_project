@@ -1,0 +1,691 @@
+State,Seat_No,Constituency,Seat_Type,Predicted_MLA,Party,Chance_%,Is_Sitting_MLA,Runner_Up,Runner_Up_Party,Runner_Up_Chance_%,Lead_%,Confidence
+Goa,1,MANDREM,GEN,Dayanand Raghunath Sopte,BJP,54.4,False,Jit Vinayak Arolkar,MAG,35.9,18.5,Leaning
+Goa,2,PERNEM,SC,Pravin Prabhakar Arlekar,BJP,74.2,True,Rajan Babuso Korgaonkar,MAG,20.0,54.2,Likely
+Goa,3,BICHOLIM,GEN,Rajesh Tulshidas Patnekar,BJP,41.3,False,Naresh Rajaram Sawal,MAG,37.4,3.9,Toss-up
+Goa,4,TIVIM,GEN,Nilkanth Ramnath Halarnkar,BJP,45.8,True,Kavita Kandolkar,AITC,36.6,9.2,Toss-up
+Goa,5,MAPUSA,GEN,Joshua Peter De Souza,BJP,64.1,True,Sudhir Rama Kandolkar,INC,31.5,32.6,Likely
+Goa,6,SIOLIM,GEN,Dayanand Rayu Mandrekar,BJP,48.2,False,Delilah Michael Lobo,INC,42.0,6.2,Toss-up
+Goa,7,SALIGAO,GEN,Kedar Jayprakash Naik,INC,54.2,True,Jayesh Salgaonkar,BJP,43.4,10.8,Leaning
+Goa,8,CALANGUTE,GEN,Michael Vincent Lobo,INC,57.3,True,Joseph Robert Sequeira,BJP,36.6,20.7,Leaning
+Goa,9,PORVORIM,GEN,Rohan Khaunte,BJP,82.4,True,Vikas Ramchandra Prabhudesai,INC,10.0,72.4,Likely
+Goa,10,ALDONA,GEN,Carlos Alvares Ferreira,INC,51.2,True,Glenn John Vijay Ambrose E Souza Ticlo,BJP,41.5,9.7,Toss-up
+Goa,11,PANAJI,GEN,Atanasio Monserrate,BJP,55.0,True,Utpal Manohar Parrikar,IND,32.6,22.4,Leaning
+Goa,12,TALEIGAO,GEN,Jennifer Monserrate,BJP,63.7,True,Tony Alfredo Rodrigues,INC,32.3,31.4,Likely
+Goa,13,ST. CRUZ,GEN,Antonio Caetano Fernandes,BJP,51.8,False,Rodolfo Louis Fernandes,INC,40.9,10.9,Leaning
+Goa,14,ST. ANDRE,GEN,Francisco Silveira,BJP,52.7,False,Viresh Mukesh Borkar,RGP,34.5,18.2,Leaning
+Goa,15,CUMBARJUA,GEN,Janita Pandurang Madkaikar,BJP,48.9,False,Rajesh Faldessai,INC,46.1,2.8,Toss-up
+Goa,16,MAEM,GEN,Premendra Vishnu Shet,BJP,65.3,True,Shrikrishna Ravindra Parab,RGP,18.1,47.2,Likely
+Goa,17,SANQUELIM,GEN,Dr. Pramod Sawant,BJP,49.1,True,Dharmesh Saglani,INC,47.0,2.1,Toss-up
+Goa,18,PORIEM,GEN,Deviya Vishwajit Rane,BJP,77.5,True,Vishwajit Rane,AAP,16.0,61.5,Likely
+Goa,19,VALPOI,GEN,Vishwajit Pratapsingh Rane,BJP,75.2,True,Tukaram Bharat Parab,RGP,21.2,54.0,Likely
+Goa,20,PRIOL,GEN,Govind Shepu Gaude,BJP,49.5,True,Pandurang Alias Deepak Dhavalikar,MAG,48.5,1.0,Toss-up
+Goa,21,PONDA,GEN,Ravi Naik,BJP,49.7,True,Ketan Prabhu Bhatikar,MAG,28.0,21.7,Leaning
+Goa,22,SIRODA,GEN,Subhash Shirodkar,BJP,54.5,True,Mahadev Naik,AAP,22.7,31.8,Likely
+Goa,23,MARCAIM,GEN,Ramkrishna Alias Sudin Dhavalikar,MAG,62.0,True,Sudesh Bhingi,BJP,30.3,31.7,Likely
+Goa,24,MORMUGAO,GEN,Sankalp Amonkar,INC,60.9,True,Milind Sagun Naik,BJP,36.4,24.5,Leaning
+Goa,25,VASCO-DA-GAMA,GEN,Krishna V. Salkar,BJP,59.4,True,Jose Luis Carlos Almeida,INC,40.0,19.4,Leaning
+Goa,26,DABOLIM,GEN,Mauvin Heliodoro Godinho,BJP,60.7,True,Captain Viriato Hipolito Mendonca Fernandes,INC,33.0,27.7,Leaning
+Goa,27,CORTALIM,GEN,Olencio Simoes,INC,52.0,False,Antonio Vas,IND,29.0,23.0,Leaning
+Goa,28,NUVEM,GEN,Aleixo Sequeira,INC,67.8,True,Arvind D'Costa,RGP,26.4,41.4,Likely
+Goa,29,CURTORIM,GEN,Moreno Rebelo,INC,36.1,False,Aleixo Reginaldo Lourenco,IND,32.3,3.8,Toss-up
+Goa,30,FATORDA,GEN,Damu G. Naik,BJP,47.6,False,Vijai Sardesai,GFP,47.1,0.5,Toss-up
+Goa,31,MARGAO,GEN,Digambar Kamat,INC,60.6,True,Ajgaonkar Manohar (Babu),BJP,36.2,24.4,Leaning
+Goa,32,BENAULIM,GEN,Venzy Viegas,AAP,38.5,True,Antonio Feliciano Dias (Tony),INC,36.8,1.7,Toss-up
+Goa,33,NAVELIM,GEN,Ulhas Tuenkar,BJP,49.6,True,Valanka Natasha Alemao,AITC,28.3,21.3,Leaning
+Goa,34,CUNCOLIM,GEN,Alemao Yuri,INC,51.7,True,Clafasio Dias,BJP,44.2,7.5,Toss-up
+Goa,35,VELIM,GEN,D'Silva Savio,INC,44.3,False,Cruz Silva,AAP,35.4,8.9,Toss-up
+Goa,36,QUEPEM,GEN,Altone D'Costa,INC,60.5,True,Chandrakant Kavlekar,BJP,38.2,22.3,Leaning
+Goa,37,CURCHOREM,GEN,Nilesh Cabral,BJP,52.3,True,Amit Patkar,INC,41.5,10.8,Leaning
+Goa,38,SANVORDEM,GEN,Ganesh Gaonkar,BJP,78.9,True,Deepak Prabhu Pauskar,IND,14.3,64.6,Likely
+Goa,39,SANGUEM,GEN,Subhash Uttam Phal Dessai,BJP,50.2,True,Savitri Chandrakant Kavlekar,IND,25.7,24.5,Leaning
+Goa,40,CANACONA,GEN,Ramesh Tawadkar,BJP,70.4,True,Janardhan Bhandari,INC,23.5,46.9,Likely
+Manipur,1,KHUNDRAKPAM,GEN,Thangjam Mohendro Singh,BJP,52.5,False,Thokchom Lokeshwar Singh,INC,45.9,6.6,Toss-up
+Manipur,2,HEINGANG,GEN,Nongthombam Biren Singh,BJP,87.0,True,Pangeijam Saratchandra Singh,INC,13.0,74.0,Likely
+Manipur,3,KHURAI,GEN,Laitonjam Jayananda Singh,NPP,47.9,False,Leishangthem Susindro Meitei,BJP,41.4,6.5,Toss-up
+Manipur,4,KSHETRIGAO,GEN,Sheikh Noorul Hassan,NPP,55.3,True,Nahakpam Indrajit Singh,BJP,38.8,16.5,Leaning
+Manipur,5,THONGJU,GEN,Thongam Biswajit Singh,BJP,73.6,True,Seram Neken Singh,INC,17.5,56.1,Likely
+Manipur,6,KEIRAO,GEN,Lourembam Rameshwor Meetei,BJP,75.4,True,Md. Nasiruddin Khan,NPP,24.2,51.2,Likely
+Manipur,7,ANDRO,GEN,Lourembam Sanjoy Singh,NPP,57.4,False,Thounaojam Shyamkumar,BJP,41.7,15.7,Leaning
+Manipur,8,LAMLAI,GEN,Kshetrimayum Biren Singh,JD(U),43.7,False,Khongbantabam Ibomcha,BJP,32.2,11.5,Leaning
+Manipur,9,THANGMEIBAND,GEN,Khumukcham Joykisan Singh,JD(U),63.9,True,Jotin Waikhom,BJP,31.2,32.7,Likely
+Manipur,10,URIPOK,GEN,Yumnam Joykumar Singh,NPP,41.5,False,Khwairakpam Raghumani Singh,BJP,31.2,10.3,Leaning
+Manipur,11,SAGOLBAND,GEN,Rajkumar Imo Singh,BJP,68.4,True,Dr. Khwairakpam Loken Singh,JD(U),28.3,40.1,Likely
+Manipur,12,KEISHAMTHONG,GEN,Maheshwar Thounaojam,RPI(A),47.6,False,Langpoklakpam Jayanta Kumar Singh,NPP,27.2,20.4,Leaning
+Manipur,13,SINGJAMEI,GEN,Yumnam Khemchand Singh,BJP,56.7,True,Oinam Romen Singh,NPP,39.1,17.6,Leaning
+Manipur,14,YAISKUL,GEN,Huidrom Vikramjit Singh,NPP,53.6,False,Thokchom Satyabrata Singh,BJP,37.8,15.8,Leaning
+Manipur,15,WANGKHEI,GEN,Thangjam Arunkumar,JD(U),37.5,True,Okram Henry,BJP,32.1,5.4,Toss-up
+Manipur,16,SEKMAI,SC,Heikham Dingo Singh,BJP,55.4,True,Ayangbam Oken Singh,NPP,29.6,25.8,Leaning
+Manipur,17,LAMSANG,GEN,Pukhrambam Sumati Devi,NPP,57.1,False,Sorokhaibam Rajen Singh,BJP,41.9,15.2,Leaning
+Manipur,18,KONTHOUJAM,GEN,Konthoujam Sharat Singh,NPP,51.4,False,Dr. Sapam Ranjan Singh,BJP,36.7,14.7,Leaning
+Manipur,19,PATSOI,GEN,Akoijam Mirabai Devi,INC,38.1,False,R.K. Rameshwar Singh,NPP,35.2,2.9,Toss-up
+Manipur,20,LANGTHABAL,GEN,Karam Shyam,BJP,50.5,True,Okram Joy Singh,INC,32.1,18.4,Leaning
+Manipur,21,NAORIYA PAKHANGLAKPA,GEN,Soibam Subhaschandra Singh,NPP,41.3,False,Sagolshem Kebi Devi,BJP,36.5,4.8,Toss-up
+Manipur,22,WANGOI,GEN,Khuraijam Loken Singh,NPP,59.0,True,Oinam Lukhoi Singh,BJP,33.0,26.0,Leaning
+Manipur,23,MAYANG IMPHAL,GEN,Kongkham Robindro Singh,BJP,62.7,True,Urikhimbam Ramesh Singh,NPP,21.9,40.8,Likely
+Manipur,24,NAMBOL,GEN,Thounaojam Basanta Kumar Singh,BJP,69.0,True,Nameirakpam Loken Singh,INC,31.0,38.0,Likely
+Manipur,25,OINAM,GEN,Irengbam Nalini Devi,NPP,48.6,True,Laishram Radhakishore Singh,BJP,41.2,7.4,Toss-up
+Manipur,26,BISHNUPUR,GEN,Oinam Nabakishore Singh,JD(U),47.8,False,Konthoujam Govindas Singh,BJP,43.0,4.8,Toss-up
+Manipur,27,MOIRANG,GEN,Thongam Shanti Singh,NPP,43.4,True,Mairembam Prithviraj Singh,BJP,36.2,7.2,Toss-up
+Manipur,28,THANGA,GEN,Tongbram Robindro Singh,BJP,79.0,True,Birla Haobijam,INC,21.0,58.0,Likely
+Manipur,29,KUMBI,GEN,Ahanthem Shanjoy Singh,JD(U),46.3,False,Ningthoujam Mangi Singh,NPP,30.7,15.6,Leaning
+Manipur,30,LILONG,GEN,Mohd Abdul Nasir,JD(U),48.3,True,Y. Antas Khan,BJP,43.4,4.9,Toss-up
+Manipur,31,THOUBAL,GEN,Okram Ibobi Singh,INC,59.1,True,Leitanthem Basanta Singh,BJP,40.4,18.7,Leaning
+Manipur,32,WANGKHEM,GEN,Yumnam Nabachandra Singh,BJP,39.9,False,Keisham Meghachandra Singh,INC,35.7,4.2,Toss-up
+Manipur,33,HEIROK,GEN,Thokchom Radheshyam Singh,BJP,47.3,True,Moirangthem Okendro,INC,34.3,13.0,Leaning
+Manipur,34,WANGJING TENTHA,GEN,Paonam Brojen Singh,BJP,51.2,True,Moirangthem Hemanta Singh,INC,34.8,16.4,Leaning
+Manipur,35,KHANGABOK,GEN,Surjakumar Okram,INC,58.3,True,Khundrakpam Menjor Mangang,BJP,24.8,33.5,Likely
+Manipur,36,WABGAI,GEN,Dr.Usham Deben Singh,BJP,37.7,True,Md.Fajur Rahim,INC,33.3,4.4,Toss-up
+Manipur,37,KAKCHING,GEN,Mayanglambam Rameshwar Singh,NPP,42.5,True,Yengkhom Surchandra Singh,BJP,42.0,0.5,Toss-up
+Manipur,38,HIYANGLAM,GEN,Dr. Yumnam Radheshyam Singh,BJP,37.6,True,Elangbam Dwijamani Singh,JD(U),35.3,2.3,Toss-up
+Manipur,39,SUGNU,GEN,Kangujam Ranjit Singh,INC,52.6,True,Mayanglambam Binod,BJP,43.6,9.0,Toss-up
+Manipur,40,JIRIBAM,GEN,Md. Achab Uddin,JD(U),49.7,True,Nameirakpam Budhachandra Singh,BJP,36.8,12.9,Leaning
+Manipur,41,CHANDEL,ST,Ss. Olish,BJP,73.5,True,Langhu Paulhring Anal,NPF,26.5,47.0,Likely
+Manipur,42,TENGNOUPAL,ST,Letpao Haokip,BJP,67.0,True,D. Korungthang,NPF,24.1,42.9,Likely
+Manipur,43,PHUNGYAR,ST,Leishiyo Keishing,NPF,52.5,True,Awung Shimray Hopingson,BJP,31.9,20.6,Leaning
+Manipur,44,UKHRUL,ST,Ram Muivah,NPF,37.8,True,Alfred Kanngam S. Arthur,INC,31.1,6.7,Toss-up
+Manipur,45,CHINGAI,ST,Ningam Chamroy,NPP,40.4,False,Khashim Vashum,NPF,38.2,2.2,Toss-up
+Manipur,46,SAIKUL,ST,Kimneo Haokip Hangshing,KPA,52.6,True,Kenn Raikhan,IND,28.4,24.2,Leaning
+Manipur,47,KARONG,ST,R Yuh Jonathan Tao,BJP,42.4,False,J Kumo Sha,IND,40.8,1.6,Toss-up
+Manipur,48,MAO,ST,Losii Dikho,NPF,53.2,True,Woba Joram,IND,34.7,18.5,Leaning
+Manipur,49,TADUBI,ST,N. Kayisii,NPP,53.1,True,M. Francis Ngajokpa,NPF,44.5,8.6,Toss-up
+Manipur,50,KANGPOKPI,GEN,Nemcha Kipgen,BJP,62.7,True,Soshim Gurung,JD(U),33.4,29.3,Leaning
+Manipur,51,SAITU,ST,Ngamthang Haokip,BJP,56.6,False,Haokholet Kipgen,IND,27.5,29.1,Leaning
+Manipur,52,TAMEI,ST,Z. Kikhonbou Newmai,NPP,43.6,False,Awangbow Newmai,NPF,42.4,1.2,Toss-up
+Manipur,53,TAMENGLONG,ST,Janghemlung Panmei,NPP,48.2,True,Huri Golmei,BJP,26.6,21.6,Leaning
+Manipur,54,NUNGBA,ST,Dinganglung Gangmei,BJP,73.3,True,Gaikhangam,INC,26.7,46.6,Likely
+Manipur,55,TIPAIMUKH,ST,Ngursanglur Sanate,JD(U),55.6,True,Chalton Lien Amo,BJP,28.6,27.0,Leaning
+Manipur,56,THANLON,ST,Khanthang Tonsing,NPP,53.5,False,Vungzagin Valte,BJP,40.4,13.1,Leaning
+Manipur,57,HENGLEP,ST,Letzamang Haokip,BJP,78.4,True,T. Manga Vaiphei,INC,11.0,67.4,Likely
+Manipur,58,CHURACHANDPUR,ST,L.M. Khaute,JD(U),50.5,True,V Hangkhanlian,BJP,37.3,13.2,Leaning
+Manipur,59,SAIKOT,ST,Paolienlal Haokip,BJP,42.6,True,Khaipao Haokip,NPP,41.5,1.1,Toss-up
+Manipur,60,SINGHAT,ST,Chinlunthang,KPA,60.2,True,Ginsuanhau Zou,BJP,33.0,27.2,Leaning
+Punjab,1,SUJANPUR,GEN,Dinesh Singh (Babbu),BJP,37.0,False,Amit Singh (Manto),AAP,34.1,2.9,Toss-up
+Punjab,2,BHOA,SC,Lal Chand,AAP,46.8,True,Joginder Pal,INC,39.3,7.5,Toss-up
+Punjab,3,PATHANKOT,GEN,Vibhuti Sharma,AAP,39.5,False,Ashwani Kumar Sharma,BJP,31.9,7.6,Toss-up
+Punjab,4,GURDASPUR,GEN,Raman Bahl,AAP,49.7,False,Barindermeet Singh Pahra,INC,34.5,15.2,Leaning
+Punjab,5,DINA NAGAR,SC,Shamsher Singh,AAP,57.4,False,Aruna Chaudhary,INC,36.3,21.1,Leaning
+Punjab,6,QADIAN,GEN,Jagroop Singh Sekhwan,AAP,49.9,False,Partap Singh Bajwa,INC,31.2,18.7,Leaning
+Punjab,7,BATALA,GEN,Amansher Singh (Shery Kalsi),AAP,87.1,True,Sucha Singh Chhotepur,SAD,9.1,78.0,Likely
+Punjab,8,SRI HARGOBINDPUR,SC,Amarpal Singh,AAP,81.2,True,Rajanbir Singh,SAD,11.7,69.5,Likely
+Punjab,9,FATEHGARH CHURIAN,GEN,Balbir Singh,AAP,49.3,False,Tript Rajinder Singh Bajwa,INC,35.5,13.8,Leaning
+Punjab,10,DERA BABA NANAK,GEN,Gurdeep Singh Randhawa,AAP,49.8,True,Jatinder Kaur Randhawa,IND,27.8,22.0,Leaning
+Punjab,11,AJNALA,GEN,Kuldeep Singh Dhaliwal,AAP,76.0,True,Harpartap Singh,INC,15.4,60.6,Likely
+Punjab,12,RAJA SANSI,GEN,Baldev Singh Miadian,AAP,57.7,False,Sukhbinder Singh Sarkaria,INC,24.2,33.5,Likely
+Punjab,13,MAJITHA,GEN,Sukhjinder Raj Singh (Lalli),AAP,49.5,False,Ganieve Kaur Majithia,SAD,46.9,2.6,Toss-up
+Punjab,14,JANDIALA,SC,Harbhajan Singh E.T.O.,AAP,93.6,True,Sukhwinder Singh Danny Bandala,INC,3.5,90.1,Likely
+Punjab,15,AMRITSAR NORTH,GEN,Kunwar Vijay Pratap Singh,AAP,89.8,True,Sunil Dutti,INC,8.1,81.7,Likely
+Punjab,16,AMRITSAR WEST,SC,Dr. Jasbir Singh Sandhu,AAP,95.8,True,Raj Kumar Verka,INC,2.4,93.4,Likely
+Punjab,17,AMRITSAR CENTRAL,GEN,Ajay Gupta,AAP,86.6,True,Om Parkash Soni,INC,9.4,77.2,Likely
+Punjab,18,AMRITSAR EAST,GEN,Jeevan Jyot Kaur,AAP,74.7,True,Navjot Singh Sidhu,INC,12.6,62.1,Likely
+Punjab,19,AMRITSAR SOUTH,GEN,Inderbir Singh Nijjar,AAP,90.6,True,Inderbir Singh Bolaria,INC,5.1,85.5,Likely
+Punjab,20,ATTARI,SC,Jaswinder Singh,AAP,90.8,True,Gulzar Singh Ranike,SAD,5.1,85.7,Likely
+Punjab,21,TARN TARAN,GEN,Harmeet Singh Sandhu,AAP,79.8,True,Sukhwinder Kaur,SAD,10.3,69.5,Likely
+Punjab,22,KHEM KARAN,GEN,Sarvan Singh Dhun,AAP,77.9,True,Virsa Singh Valtoha,SAD,14.3,63.6,Likely
+Punjab,23,PATTI,GEN,Laljit Singh Bhullar,AAP,73.2,True,Adaish Partap Singh Kairon,SAD,14.1,59.1,Likely
+Punjab,24,KHADOOR SAHIB,GEN,Manjinder Singh Lalpura,AAP,79.4,True,Ranjit Singh Brahampura,SAD,13.4,66.0,Likely
+Punjab,25,BABA BAKALA,SC,Dalbir Singh Tong,AAP,88.0,True,Baljit Singh Jalal Ushman,SAD,6.2,81.8,Likely
+Punjab,26,BHOLATH,GEN,Sukhpal Singh Khaira,INC,52.7,True,Ranjit Singh Rana,AAP,35.8,16.9,Leaning
+Punjab,27,KAPURTHALA,GEN,Rana Gurjeet Singh,INC,48.8,True,Manju Rana,AAP,48.3,0.5,Toss-up
+Punjab,28,SULTANPUR LODHI,GEN,Sajjan Singh Cheema,AAP,62.6,False,Rana Inder Partap Singh,IND,26.1,36.5,Likely
+Punjab,29,PHAGWARA,SC,Joginder Singh Mann,AAP,39.6,False,Jasvir Singh Garhi,BSP,38.7,0.9,Toss-up
+Punjab,30,PHILLAUR,SC,Prem Kumar,AAP,53.2,False,Vikramjit Singh Chaudhary,INC,40.2,13.0,Leaning
+Punjab,31,NAKODAR,GEN,Inderjit Kaur Mann,AAP,61.6,True,Dr. Navjot Singh Dahiya,INC,25.7,35.9,Likely
+Punjab,32,SHAHKOT,GEN,Rattan Singh,AAP,40.3,False,Hardev Singh Laddi,INC,36.9,3.4,Toss-up
+Punjab,33,KARTARPUR,SC,Balkar Singh,AAP,54.7,True,Advocate Balwinder Kumar,BSP,24.3,30.4,Likely
+Punjab,34,JALANDHAR WEST,SC,Mohinder Bhagat,AAP,74.4,True,Sheetal Angural,BJP,17.0,57.4,Likely
+Punjab,35,JALANDHAR CENTRAL,GEN,Raman Arora,AAP,47.7,True,Rajinder Beri,INC,28.9,18.8,Leaning
+Punjab,36,JALANDHAR NORTH,GEN,Dinesh Dhall,AAP,47.2,False,Avtar Singh Junior,INC,40.3,6.9,Toss-up
+Punjab,37,JALANDHAR CANTT.,GEN,Surinder Singh Sodhi,AAP,46.8,False,Pargat Singh Powar,INC,37.3,9.5,Toss-up
+Punjab,38,ADAMPUR,SC,Jit Lal Bhatti,AAP,49.5,False,Sukhwinder Singh Kotli,INC,35.6,13.9,Leaning
+Punjab,39,MUKERIAN,GEN,Prof. Gurdhian Singh Multani,AAP,48.2,False,Jangi Lal Mahajan,BJP,35.9,12.3,Leaning
+Punjab,40,DASUYA,GEN,Karambir Singh,AAP,76.9,True,Raghunath Singh Rana,BJP,12.8,64.1,Likely
+Punjab,41,URMAR,GEN,Jasvir Singh Raja Gill,AAP,63.2,True,Sangat Singh Gilzian,INC,26.9,36.3,Likely
+Punjab,42,SHAM CHAURASI,SC,Dr.Ravjot Singh,AAP,88.5,True,Pawan Kumar Adia,INC,9.1,79.4,Likely
+Punjab,43,HOSHIARPUR,GEN,Bram Shanker (Jimpa),AAP,76.5,True,Sunder Sham Arora,INC,12.5,64.0,Likely
+Punjab,44,CHABBEWAL,SC,Dr. Ishank Kumar,AAP,83.4,True,Sohan Singh Thandal,BJP,9.1,74.3,Likely
+Punjab,45,GARHSHANKAR,GEN,Jai Krishan,AAP,69.6,True,Amarpreet Singh Lally,INC,18.0,51.6,Likely
+Punjab,46,BANGA,SC,Kuljit Singh Sarhal,AAP,62.8,False,Sukhwinder Kumar Sukhi Dr.,SAD,19.5,43.3,Likely
+Punjab,47,NAWAN SHAHR,GEN,Lalit Mohan Ballu,AAP,47.6,False,Dr. Nachhatar Pal,BSP,28.5,19.1,Leaning
+Punjab,48,BALACHAUR,GEN,Santosh Kumari Katariaa,AAP,63.0,True,Sunita Rani,SAD,23.5,39.5,Likely
+Punjab,49,ANANDPUR SAHIB,GEN,Harjot Singh Bains,AAP,91.9,True,Kanwar Pal Singh,INC,4.4,87.5,Likely
+Punjab,50,RUPNAGAR,GEN,Dinesh Kumar Chadha,AAP,86.5,True,Dr. Daljit Singh Cheema,SAD,7.1,79.4,Likely
+Punjab,51,CHAMKAUR SAHIB,SC,Charanjit Singh,AAP,73.9,True,Charanjit Singh Channi,INC,25.5,48.4,Likely
+Punjab,52,KHARAR,GEN,Anmol Gagan Maan,AAP,91.0,True,Vijay Sharma Tinku,INC,6.1,84.9,Likely
+Punjab,53,S.A.S.NAGAR,GEN,Kulwant Singh,AAP,93.7,True,Sanjeev Vashisht,BJP,3.9,89.8,Likely
+Punjab,54,BASSI PATHANA,SC,Rupinder Singh,AAP,93.9,True,Gurpreet Singh,INC,5.3,88.6,Likely
+Punjab,55,FATEHGARH SAHIB,GEN,Lakhbir Singh Rai,AAP,88.9,True,Didar Singh Bhatti,BJP,6.4,82.5,Likely
+Punjab,56,AMLOH,GEN,Gurinder Singh Garry Birring,AAP,90.4,True,Kaka Randeep Singh Nabha,INC,6.1,84.3,Likely
+Punjab,57,KHANNA,GEN,Tarunpreet Singh Sond,AAP,90.4,True,Gurkirat Singh,INC,5.5,84.9,Likely
+Punjab,58,SAMRALA,GEN,Jagtar Singh Diyalpura,AAP,88.8,True,Paramjit Singh Dhillon,SAD,6.1,82.7,Likely
+Punjab,59,SAHNEWAL,GEN,Hardeep Singh Mundian,AAP,81.4,True,Sharanjit Singh Dhillon,SAD,10.8,70.6,Likely
+Punjab,60,LUDHIANA EAST,GEN,Daljit Singh Grewal (Bhola),AAP,94.3,True,Sanjeev Talwar,INC,3.8,90.5,Likely
+Punjab,61,LUDHIANA SOUTH,GEN,Rajinder Pal Kaur,AAP,87.5,True,Satinderpal Singh Tajpuri,BJP,6.2,81.3,Likely
+Punjab,62,ATAM NAGAR,GEN,Kulwant Singh Sidhu,AAP,91.7,True,Kamaljit Singh Karwal,INC,5.1,86.6,Likely
+Punjab,63,LUDHIANA CENTRAL,GEN,Ashok Parashar (Pappi),AAP,63.6,True,Gurdev Sharma Debi,BJP,23.4,40.2,Likely
+Punjab,64,LUDHIANA WEST,GEN,Sanjeev Arora,AAP,76.6,True,Advocate Bikram Singh Sidhu,BJP,17.2,59.4,Likely
+Punjab,65,LUDHIANA NORTH,GEN,Madan Lal Bagga,AAP,77.6,True,Parveen Bansal,BJP,13.6,64.0,Likely
+Punjab,66,GILL,SC,Jiwan Singh Sangowal,AAP,91.0,True,Darshan Singh Shivalik,SAD,5.2,85.8,Likely
+Punjab,67,PAYAL,SC,Manwinder Singh Giaspura,AAP,91.5,True,Lakhvir Singh,INC,5.2,86.3,Likely
+Punjab,68,DAKHA,GEN,Dr. K. N. S. Kang,AAP,54.9,False,Manpreet Singh Ayali,SAD,29.8,25.1,Leaning
+Punjab,69,RAIKOT,SC,Hakam Singh Thekedar,AAP,87.8,True,Kamil Amar Singh,INC,11.5,76.3,Likely
+Punjab,70,JAGRAON,SC,Sarvjit Kaur Manuke,AAP,91.1,True,Jagtar Singh Jagga Hissowal,INC,4.7,86.4,Likely
+Punjab,71,NIHAL SINGH WALA,SC,Manjit Singh Bilaspur,AAP,93.1,True,Bhupinder Singh Sahoke,INC,5.3,87.8,Likely
+Punjab,72,BHAGHA PURANA,GEN,Amritpal Singh Sukhanand,AAP,88.2,True,Darshan Singh Brar,INC,10.4,77.8,Likely
+Punjab,73,MOGA,GEN,Dr. Amandeep Kaur Arora,AAP,81.4,True,Malvika Sood,INC,14.9,66.5,Likely
+Punjab,74,DHARAMKOT,GEN,Devinderjeet Singh Laddi Dhose,AAP,88.0,True,Sukhjit Singh Kaka Lohgarh,INC,6.3,81.7,Likely
+Punjab,75,ZIRA,GEN,Naresh Kataria,AAP,81.8,True,Kulbir Singh Zira,INC,10.8,71.0,Likely
+Punjab,76,FIROZPUR CITY,GEN,Ranbir Singh,AAP,83.8,True,Parminder Singh Pinki,INC,8.1,75.7,Likely
+Punjab,77,FIROZPUR RURAL,SC,Rajneesh Kumar Dahiya,AAP,88.5,True,Ashu Banger,INC,7.0,81.5,Likely
+Punjab,78,GURU HAR SAHAI,GEN,Fauja Singh,AAP,77.3,True,Vardev Singh,SAD,14.5,62.8,Likely
+Punjab,79,JALALABAD,GEN,Jagdeep Kamboj,AAP,80.7,True,Sukhbir Singh Badal,SAD,11.9,68.8,Likely
+Punjab,80,FAZILKA,GEN,Narinder Pal Singh Sawna,AAP,83.7,True,Surjit Kumar Jyani,BJP,9.0,74.7,Likely
+Punjab,81,ABOHAR,GEN,Kuldeep Kumar Alias Deep Kamboj,AAP,60.5,False,Sandeep Jakhar,INC,32.4,28.1,Leaning
+Punjab,82,BALLUANA,SC,Amandeep Singh Musafir,AAP,71.6,True,Vandana Sangwal,BJP,21.9,49.7,Likely
+Punjab,83,LAMBI,GEN,Gurmeet Singh Khudian,AAP,75.2,True,Parkash Singh Badal,SAD,17.5,57.7,Likely
+Punjab,84,GIDDERBAHA,GEN,Hardeep Singh Dimpy Dhillon,AAP,83.8,True,Amrita Warring,INC,16.2,67.6,Likely
+Punjab,85,MALOUT,SC,Dr. Baljit Kaur,AAP,92.5,True,Harpreet Singh,SAD,4.4,88.1,Likely
+Punjab,86,MUKTSAR,GEN,Jagdeep Singh 'Kaka Brar',AAP,85.1,True,Karan Kaur,INC,11.4,73.7,Likely
+Punjab,87,FARIDKOT,GEN,Gurdit Singh Sekhon,AAP,83.4,True,Kushaldeep Singh Dhillon 'Kikki Dhillon',INC,11.4,72.0,Likely
+Punjab,88,KOTKAPURA,GEN,Kultar Singh Sandhwan,AAP,83.1,True,Mantar Singh Brar,SAD,11.9,71.2,Likely
+Punjab,89,JAITU,SC,Amolak Singh,AAP,93.2,True,Darshan Singh,INC,4.4,88.8,Likely
+Punjab,90,RAMPURA PHUL,GEN,Balkar Singh Sidhu,AAP,71.2,True,Sikander Singh Maluka,SAD,17.5,53.7,Likely
+Punjab,91,BHUCHO MANDI,SC,Jagsir Singh,AAP,91.3,True,Darshan Singh Kotfatta,SAD,4.5,86.8,Likely
+Punjab,92,BATHINDA URBAN,GEN,Jagroop Singh Gill,AAP,88.3,True,Manpreet Singh Badal,BJP,8.3,80.0,Likely
+Punjab,93,BATHINDA RURAL,SC,Amit Rattan Kotfatta,AAP,93.2,True,Parkash Singh Bhatti,SAD,3.6,89.6,Likely
+Punjab,94,TALWANDI SABO,GEN,Prof. Baljinder Kaur,AAP,80.2,True,Khushbaz Singh Jattana,INC,10.1,70.1,Likely
+Punjab,95,MAUR,GEN,Sukhveer Singh Maiserkhana,AAP,91.1,True,Lakha Singh Sidhana,IND,6.1,85.0,Likely
+Punjab,96,MANSA,GEN,Dr.Vijay Singla,AAP,91.2,True,Shubhdeep Singh Sidhu Moose Wala,INC,6.8,84.4,Likely
+Punjab,97,SARDULGARH,GEN,Gurpreet Singh Banawali,AAP,91.8,True,Bikram Singh,INC,4.6,87.2,Likely
+Punjab,98,BUDHLADA,SC,Budh Ram,AAP,93.6,True,Dr. Nishan Singh Hakamwala,SAD,3.2,90.4,Likely
+Punjab,99,LEHRA,GEN,Barinder Kumar Goyal Vakeel,AAP,73.1,True,Parminder Singh Dhindsa,SAD(S),15.3,57.8,Likely
+Punjab,100,DIRBA,SC,Harpal Singh Cheema,AAP,90.9,True,Gulzar Singh Moonak,SAD,5.3,85.6,Likely
+Punjab,101,SUNAM,GEN,Aman Arora,AAP,91.8,True,Jaswinder Singh Dhiman S/O Amarjit Singh,INC,4.6,87.2,Likely
+Punjab,102,BHADAUR,SC,Labh Singh Ugoke,AAP,88.2,True,Charanjit Singh Channi,INC,9.7,78.5,Likely
+Punjab,103,BARNALA,GEN,Harinder Singh Dhaliwal,AAP,61.3,False,Kuldeep Singh Dhillon Kala Dhillon,INC,27.0,34.3,Likely
+Punjab,104,MEHAL KALAN,SC,Kulwant Singh Pandori,AAP,83.8,True,Harchand Kaur,INC,8.7,75.1,Likely
+Punjab,105,MALERKOTLA,GEN,Mohammad Jamil Ur Rahman,AAP,83.4,True,Razia Sultana,INC,13.9,69.5,Likely
+Punjab,106,AMARGARH,GEN,Prof. Jaswant Singh Gajjan Majra,AAP,59.1,True,Simranjit Singh Mann,SAD(M),29.5,29.6,Leaning
+Punjab,107,DHURI,GEN,Bhagwant Mann,AAP,91.9,True,Parkash Chand Garg,SAD,4.3,87.6,Likely
+Punjab,108,SANGRUR,GEN,Narinder Kaur Bharaj,AAP,90.6,True,Arvind Khanna,BJP,5.1,85.5,Likely
+Punjab,109,NABHA,SC,Gurdev Singh Dev Maan,AAP,88.7,True,Sadhu Singh,INC,6.9,81.8,Likely
+Punjab,110,PATIALA RURAL,GEN,Dr.Balbir Singh,AAP,91.0,True,Mohit Mohindra,INC,6.8,84.2,Likely
+Punjab,111,RAJPURA,GEN,Neena Mittal,AAP,78.7,True,Jagdish Kumar Jagga,BJP,13.6,65.1,Likely
+Punjab,112,DERA BASSI,GEN,Kuljit Singh Randhawa,AAP,86.4,True,Deepinder Singh Dhillon,INC,6.8,79.6,Likely
+Punjab,113,GHANAUR,GEN,Gurlal Ghanaur,AAP,91.4,True,Madan Lal,INC,5.4,86.0,Likely
+Punjab,114,SANOUR,GEN,Harmit Singh Pathanmajra,AAP,90.6,True,Harinder Pal Singh Harry Mann,INC,6.5,84.1,Likely
+Punjab,115,PATIALA,GEN,Ajit Pal Singh Kohli,AAP,81.4,True,Amarinder Singh,PLC,17.1,64.3,Likely
+Punjab,116,SAMANA,GEN,Chetan Singh Jouramajra,AAP,87.7,True,Surjit Singh Rakhra,SAD,6.3,81.4,Likely
+Punjab,117,SHUTRANA,SC,Kulwant Singh Bazigar,AAP,90.1,True,Vaninder Kaur Loomba,SAD,5.3,84.8,Likely
+Uttar Pradesh,1,BEHAT,GEN,Umar Ali Khan,SP,60.8,True,Naresh Saini,BJP,37.7,23.1,Leaning
+Uttar Pradesh,2,NAKUR,GEN,Dr. Dharam Singh Saini,SP,53.8,False,Mukesh Choudhary,BJP,41.8,12.0,Leaning
+Uttar Pradesh,3,SAHARANPUR NAGAR,GEN,Sanjay Garg,SP,55.4,False,Rajeev Gumber,BJP,43.3,12.1,Leaning
+Uttar Pradesh,4,SAHARANPUR,GEN,Ashu Malik,SP,58.2,True,Jagpal Singh,BJP,37.9,20.3,Leaning
+Uttar Pradesh,5,DEOBAND,GEN,Kartikey Rana,SP,57.9,False,Brijesh,BJP,39.6,18.3,Leaning
+Uttar Pradesh,6,RAMPUR MANIHARAN,SC,Devender Kumar Nim,BJP,57.7,True,Vivek Kant,RLD,29.2,28.5,Leaning
+Uttar Pradesh,7,GANGOH,GEN,Inder Sain,SP,56.0,False,Kirat Singh,BJP,39.3,16.7,Leaning
+Uttar Pradesh,8,KAIRANA,GEN,Nahid Hasan,SP,60.2,True,Mriganka Singh,BJP,39.5,20.7,Leaning
+Uttar Pradesh,9,THANA BHAWAN,GEN,Suresh Kumar,BJP,54.2,False,Ashraf Ali Khan,RLD,45.4,8.8,Toss-up
+Uttar Pradesh,10,SHAMLI,GEN,Tejendra Singh,BJP,52.1,False,Persann Kumar,RLD,46.8,5.3,Toss-up
+Uttar Pradesh,11,BUDHANA,GEN,Umesh Malik,BJP,57.7,False,Rajpal Singh Baliyan,RLD,41.6,16.1,Leaning
+Uttar Pradesh,12,CHARTHAWAL,GEN,Pankaj Kumar Malik,SP,55.2,True,Sapna Kashyap,BJP,43.0,12.2,Leaning
+Uttar Pradesh,13,PURQAZI,SC,Pramod Utwal,BJP,50.3,False,Anil Kumar,RLD,46.9,3.4,Toss-up
+Uttar Pradesh,14,MUZAFFARNAGAR,GEN,Kapil Dev Agarwal,BJP,62.2,True,Saurabh,RLD,37.2,25.0,Leaning
+Uttar Pradesh,15,KHATAULI,GEN,Rajkumari,BJP,55.7,False,Madan Bhaiya,RLD,42.2,13.5,Leaning
+Uttar Pradesh,16,MEERAPUR,GEN,Prashant Chaudhary,BJP,36.6,False,Sumbul Rana,SP,35.2,1.4,Toss-up
+Uttar Pradesh,17,NAJIBABAD,GEN,Tasleem Ahmad,SP,60.9,True,Raja Bharatendra Singh,BJP,36.4,24.5,Leaning
+Uttar Pradesh,18,NAGINA,SC,Manoj Kumar Paras,SP,54.8,True,Dr Yashwant Singh,BJP,42.7,12.1,Leaning
+Uttar Pradesh,19,BARHAPUR,GEN,Kapil Kumar,SP,53.9,False,Kunwar Sushant Singh,BJP,44.1,9.8,Toss-up
+Uttar Pradesh,20,DHAMPUR,GEN,Naim Ul Hasan,SP,56.6,False,Ashok Kumar Rana,BJP,39.3,17.3,Leaning
+Uttar Pradesh,21,NEHTAUR,SC,Munshiram,RLD,51.1,False,Omkumar,BJP,43.6,7.5,Toss-up
+Uttar Pradesh,22,BIJNOR,GEN,Suchi,BJP,48.3,True,Neeraj Chaudhary,RLD,47.1,1.2,Toss-up
+Uttar Pradesh,23,CHANDPUR,GEN,Kamlesh Saini,BJP,49.8,False,Swami Omvesh,SP,47.0,2.8,Toss-up
+Uttar Pradesh,24,NOORPUR,GEN,Ram Avatar Singh,SP,52.1,True,Chandraprakash Singh,BJP,43.7,8.4,Toss-up
+Uttar Pradesh,25,KANTH,GEN,Kamal Akhtar,SP,62.8,True,Rajesh Kumar Singh,BJP,35.3,27.5,Leaning
+Uttar Pradesh,26,THAKURDWARA,GEN,Navab Jan,SP,54.8,True,Ajay Pratap Singh,BJP,44.7,10.1,Leaning
+Uttar Pradesh,27,MORADABAD RURAL,GEN,Mohd Nasir,SP,66.1,True,K K Misra,BJP,33.5,32.6,Likely
+Uttar Pradesh,28,MORADABAD,GEN,Mohd Yusuf Ansari,SP,57.3,False,Ritesh Kumar Gupta,BJP,42.2,15.1,Leaning
+Uttar Pradesh,29,KUNDARKI,GEN,Ramveer Singh,BJP,66.6,True,Mohammad Rizwan,SP,32.7,33.9,Likely
+Uttar Pradesh,30,BILARI,GEN,Mohammad Faheem Irfan,SP,51.1,True,Parmeshwar Lal,BJP,46.9,4.2,Toss-up
+Uttar Pradesh,31,CHANDAUSI,SC,Gulab Debi,BJP,50.6,True,Km Vimlesh Kumari,SP,48.3,2.3,Toss-up
+Uttar Pradesh,32,ASMOLI,GEN,Pinki Singh,SP,55.4,True,Harendra Kumar,BJP,42.3,13.1,Leaning
+Uttar Pradesh,33,SAMBHAL,GEN,Iqbal Mehmood,SP,60.6,True,Rajesh Singhal,BJP,36.7,23.9,Leaning
+Uttar Pradesh,34,SUAR TANDA,GEN,Anuradha Chauhan,SP,58.7,False,Shafeek Ahmed Ansari,AD(S),40.1,18.6,Leaning
+Uttar Pradesh,35,CHAMRAUA,GEN,Naseer Ahmad Khan,SP,61.2,True,Mohan Kumar Lodhi,BJP,34.3,26.9,Leaning
+Uttar Pradesh,36,BILASPUR,GEN,Amarjeet Singh,SP,57.4,False,Baldev Singh Aulakh,BJP,41.1,16.3,Leaning
+Uttar Pradesh,37,RAMPUR,GEN,Akash Saxena (Honey),BJP,57.6,True,Mohd. Asim Raja,SP,41.3,16.3,Leaning
+Uttar Pradesh,38,MILAK,SC,Vijay Singh,SP,55.2,False,Rajbala Singh,BJP,43.1,12.1,Leaning
+Uttar Pradesh,39,DHANAURA,SC,Vivek Singh,SP,56.2,False,Rajeev Kumar,BJP,40.4,15.8,Leaning
+Uttar Pradesh,40,NAUGAWAN SADAT,GEN,Samarpal Singh,SP,54.3,True,Devender Nagpal,BJP,41.6,12.7,Leaning
+Uttar Pradesh,41,AMROHA,GEN,Mehboob Ali,SP,68.3,True,Ram Singh,BJP,30.1,38.2,Likely
+Uttar Pradesh,42,HASANPUR,GEN,Mukhya Gurjar,SP,52.2,False,Mahendra,BJP,46.6,5.6,Toss-up
+Uttar Pradesh,43,SIWALKHAS,GEN,Maninder Pal,BJP,55.1,False,Ghulam Mohammad,RLD,42.1,13.0,Leaning
+Uttar Pradesh,44,SARDHANA,GEN,Atul Pradhan,SP,54.6,True,Sangeet Singh Som,BJP,45.2,9.4,Toss-up
+Uttar Pradesh,45,HASTINAPUR,SC,Yogesh Verma,SP,53.5,False,Dinesh,BJP,45.2,8.3,Toss-up
+Uttar Pradesh,46,KITHORE,GEN,Satyavir Tyagi,BJP,50.2,False,Shahid Manzoor,SP,47.4,2.8,Toss-up
+Uttar Pradesh,47,MEERUT CANTONMENT,GEN,Amit Agarwal,BJP,87.2,True,Manisha Ahlawat,RLD,10.1,77.1,Likely
+Uttar Pradesh,48,MEERUT,GEN,Rafiq Ansari,SP,58.3,True,Kamal Dutt Sharma,BJP,40.5,17.8,Leaning
+Uttar Pradesh,49,MEERUT SOUTH,GEN,Mohd Adil,SP,51.8,False,Dr. Somendra Singh Tomar,BJP,47.3,4.5,Toss-up
+Uttar Pradesh,50,CHAPRAULI,GEN,Sahender Singh Ramala,BJP,58.2,False,Ajay Kumar,RLD,41.6,16.6,Leaning
+Uttar Pradesh,51,BARAUT,GEN,Jaiveer,RLD,52.0,False,Krishan Pal Malik,BJP,47.1,4.9,Toss-up
+Uttar Pradesh,52,BAGHPAT,GEN,Yogesh Dhama,BJP,51.1,True,Mohd Ahmed Hameed,RLD,48.1,3.0,Toss-up
+Uttar Pradesh,53,LONI,GEN,Nandkishor,BJP,59.6,True,Madan Bhaiya,RLD,39.2,20.4,Leaning
+Uttar Pradesh,54,MURADNAGAR,GEN,Ajit Pal Tyagi,BJP,82.9,True,Surendra Kumar Munni,RLD,15.8,67.1,Likely
+Uttar Pradesh,55,SAHIBABAD,GEN,Sunil Kumar Sharma,BJP,69.5,True,Amarpal Sharma,SP,29.7,39.8,Likely
+Uttar Pradesh,56,GHAZIABAD,GEN,Sanjeev Sharma,BJP,70.4,True,Singh Raj Jatav,SP,27.5,42.9,Likely
+Uttar Pradesh,57,MODINAGAR,GEN,Dr. Manju Shiwach,BJP,75.9,True,Sudesh Sharma,RLD,22.2,53.7,Likely
+Uttar Pradesh,58,DHOLANA,GEN,Aslam Ali,SP,51.8,False,Dharmesh Singh Tomar,BJP,45.5,6.3,Toss-up
+Uttar Pradesh,59,HAPUR,SC,Vijaypal (Aadhti),BJP,49.3,True,Gajraj Singh,RLD,47.6,1.7,Toss-up
+Uttar Pradesh,60,GARMUKHTESHWAR,GEN,Harendra Singh,BJP,53.7,True,Ravinder Chaudhary,SP,42.6,11.1,Leaning
+Uttar Pradesh,61,NOIDA,GEN,Pankaj Singh,BJP,72.4,True,Sunil Choudhary,SP,27.1,45.3,Likely
+Uttar Pradesh,62,DADRI,GEN,Tejpal Singh Nagar,BJP,69.4,True,Rajkumar Bhati,SP,29.4,40.0,Likely
+Uttar Pradesh,63,JEWAR,GEN,Dhirendra Singh,BJP,79.7,True,Avtar Singh Bhadana,RLD,17.9,61.8,Likely
+Uttar Pradesh,64,SIKANDRABAD,GEN,Lakshmi Raj,BJP,55.3,True,Rahul Yadav,SP,43.7,11.6,Leaning
+Uttar Pradesh,65,BULANDSHAHR,GEN,Pradeep Kumar Chaudhary,BJP,61.3,True,Mohammad Yunus,RLD,36.8,24.5,Leaning
+Uttar Pradesh,66,SYANA,GEN,Devendra Singh Lodhi,BJP,83.2,True,Dilnawaz Khan,RLD,15.7,67.5,Likely
+Uttar Pradesh,67,ANUPSHAHR,GEN,Sanjay Kumar Sharma,BJP,89.3,True,K.K. Sharma,NCP,7.6,81.7,Likely
+Uttar Pradesh,68,DEBAI,GEN,Chandrapal Singh,BJP,67.5,True,Harish Kumar,SP,31.5,36.0,Likely
+Uttar Pradesh,69,SHIKARPUR,GEN,Anil Kumar,BJP,80.7,True,Kiranpal Singh,RLD,17.1,63.6,Likely
+Uttar Pradesh,70,KHURJA,SC,Minakshi Singh,BJP,68.0,True,Banshi Singh,SP,30.0,38.0,Likely
+Uttar Pradesh,71,KHAIR,SC,Surender Diler,BJP,54.0,True,Charu Kain,SP,34.4,19.6,Leaning
+Uttar Pradesh,72,BARAULI,GEN,Thakur Jaiveer Singh,BJP,88.4,True,Narendra Kumar Sharma,BSP,6.8,81.6,Likely
+Uttar Pradesh,73,ATRAULI,GEN,Sandeep Kumar Singh,BJP,58.3,True,Viresh Yadav,SP,41.1,17.2,Leaning
+Uttar Pradesh,74,CHHARRA,GEN,Ravendra Pal Singh,BJP,52.2,True,Laxmi Dhangar,SP,46.6,5.6,Toss-up
+Uttar Pradesh,75,KOIL,GEN,Shaz Ishaq,SP,52.3,False,Anil Parashar,BJP,46.9,5.4,Toss-up
+Uttar Pradesh,76,ALIGARH,GEN,Mukta Raja,BJP,50.2,True,Zafar Alam,SP,48.5,1.7,Toss-up
+Uttar Pradesh,77,IGLAS,SC,Rajkumar Sahyogi,BJP,69.3,True,Birpal Singh,RLD,25.8,43.5,Likely
+Uttar Pradesh,78,HATHRAS,SC,Anjula Singh Mahaur,BJP,70.2,True,Braj Mohan Rahi,SP,26.8,43.4,Likely
+Uttar Pradesh,79,SADABAD,GEN,Ramveer Upadhyay,BJP,54.5,False,Pradeep Kumar Singh,RLD,42.5,12.0,Leaning
+Uttar Pradesh,80,SIKANDRA RAO,GEN,Dr. Lalit Pratap Baghel,SP,55.2,False,Birendra Singh Rana,BJP,42.5,12.7,Leaning
+Uttar Pradesh,81,CHHATA,GEN,Laxmi Narayan,BJP,80.2,True,Tejpal Singh,RLD,17.6,62.6,Likely
+Uttar Pradesh,82,MANT,GEN,Rajesh Chaudhary,BJP,42.4,True,Dr. Sanjay Lathar,SP,38.5,3.9,Toss-up
+Uttar Pradesh,83,GOVARDHAN,GEN,Meghshyam,BJP,75.0,True,Preetam Singh,RLD,20.6,54.4,Likely
+Uttar Pradesh,84,MATHURA,GEN,Shrikant Sharma,BJP,85.4,True,Pradeep Mathur,INC,13.1,72.3,Likely
+Uttar Pradesh,85,BALDEV,SC,Puran Prakash,BJP,64.4,True,Babita Devi,RLD,34.1,30.3,Likely
+Uttar Pradesh,86,ETMADPUR,GEN,Dr. Dharmpal Singh,BJP,62.4,True,Dr.Virendra Singh Chauhan,SP,28.6,33.8,Likely
+Uttar Pradesh,87,AGRA CANTONMENT,SC,Dr. G S Dharmesh,BJP,60.2,True,Kunwar Chand,SP,36.8,23.4,Leaning
+Uttar Pradesh,88,AGRA SOUTH,GEN,Yogendra Upadhyaya,BJP,66.7,True,Vinay Agarwal,SP,31.3,35.4,Likely
+Uttar Pradesh,89,AGRA NORTH,GEN,Purushottam Khandelwal,BJP,73.4,True,Gyanendra,SP,20.5,52.9,Likely
+Uttar Pradesh,90,AGRA RURAL,SC,Baby Rani Maurya,BJP,87.3,True,Mahesh Kumar,RLD,6.5,80.8,Likely
+Uttar Pradesh,91,FATEHPUR SIKRI,GEN,Babulal,BJP,76.3,True,Brijesh Kumar,RLD,15.8,60.5,Likely
+Uttar Pradesh,92,KHERAGARH,GEN,Bhagwan Singh Kushwaha,BJP,78.6,True,Ramnath Singh Sikarwar,INC,20.5,58.1,Likely
+Uttar Pradesh,93,FATEHABAD,GEN,Chhotey Lal Verma,BJP,63.2,True,Roopali Dixit,SP,35.2,28.0,Leaning
+Uttar Pradesh,94,BAH,GEN,Rani Pakshalika Singh,BJP,53.6,True,Madhusudan Sharma,SP,37.8,15.8,Leaning
+Uttar Pradesh,95,TUNDLA,SC,Prem Pal Singh Dhangar,BJP,56.7,True,Rakesh Babu,SP,39.2,17.5,Leaning
+Uttar Pradesh,96,JASRANA,GEN,Sachin Yadav,SP,49.9,True,Manvendra Pratap Singh,BJP,48.4,1.5,Toss-up
+Uttar Pradesh,97,FIROZABAD,GEN,Manish Asija,BJP,55.3,True,Saifurrahaman Urf Chhuttan Bhai,SP,44.0,11.3,Leaning
+Uttar Pradesh,98,SHIKOHABAD,GEN,Mukesh Verma,SP,50.1,True,Om Prakash Verma,BJP,48.9,1.2,Toss-up
+Uttar Pradesh,99,SIRSAGANJ,GEN,Sarvesh Singh,SP,52.6,True,Hariom Yadav,BJP,46.5,6.1,Toss-up
+Uttar Pradesh,100,KASGANJ,GEN,Devendra Singh,BJP,57.0,True,Man Pal Singh,SP,43.0,14.0,Leaning
+Uttar Pradesh,101,AMANPUR,GEN,Hariom,BJP,63.2,True,Satyabhan,SP,34.5,28.7,Leaning
+Uttar Pradesh,102,PATIALI,GEN,Nadira Sultan,SP,52.4,True,Mamtesh Shakya,BJP,45.5,6.9,Toss-up
+Uttar Pradesh,103,ALIGANJ,GEN,Rameshwar Singh Yadav,SP,56.1,False,Satyapal Singh Rathore,BJP,42.9,13.2,Leaning
+Uttar Pradesh,104,ETAH,GEN,Jugendra Singh Yadav,SP,51.0,False,Vipin Kumar David,BJP,48.2,2.8,Toss-up
+Uttar Pradesh,105,MARHARA,GEN,Amit Gaurav,SP,51.8,False,Virendra Singh Lodhi,BJP,47.8,4.0,Toss-up
+Uttar Pradesh,106,JALESAR,SC,Ranjeet Suman,SP,51.2,False,Sanjeev Kumar,BJP,47.2,4.0,Toss-up
+Uttar Pradesh,107,MAINPURI,GEN,Rajkumar Urf Raju Yadav,SP,57.3,False,Jayveer Singh,BJP,40.8,16.5,Leaning
+Uttar Pradesh,108,BHONGAON,GEN,Alok Kumar Shakya,SP,56.5,False,Ram Naresh Agnihotri,BJP,42.7,13.8,Leaning
+Uttar Pradesh,109,KISHNI,SC,Eng. Brajesh Katheriya,SP,58.3,True,Dr. Priya Ranjan Ashu Diwakar,BJP,40.0,18.3,Leaning
+Uttar Pradesh,110,KARHAL,GEN,Tej Pratap Singh,SP,53.2,True,Anujesh Pratap Singh,BJP,44.5,8.7,Toss-up
+Uttar Pradesh,111,GUNNAUR,GEN,Ramkhiladi Singh,SP,56.3,True,Ajeet Kumar Urf Raju Yadav,BJP,43.0,13.3,Leaning
+Uttar Pradesh,112,BISAULI,SC,Kushagra Sagar,BJP,52.1,False,Ashutosh Maurya Urf Raju,SP,45.7,6.4,Toss-up
+Uttar Pradesh,113,SAHASWAN,GEN,Brajesh Yadav,SP,48.5,True,Dhirendra Kumar Bhardwaj,BJP,37.7,10.8,Leaning
+Uttar Pradesh,114,BILSI,GEN,Chandra Prakash Maurya,SP,49.6,False,Harish Chandra,BJP,49.2,0.4,Toss-up
+Uttar Pradesh,115,BADAUN,GEN,Rais Ahmad,SP,59.3,False,Mahesh Chandra Gupta,BJP,39.6,19.7,Leaning
+Uttar Pradesh,116,SHEKHUPUR,GEN,Himanshu Yadav,SP,51.1,True,Dharmendra Kumar Singh Shakya,BJP,46.4,4.7,Toss-up
+Uttar Pradesh,117,DATAGANJ,GEN,Arjun Singh,SP,59.5,False,Rajeev Singh Urf Babbu Bhaiya,BJP,39.3,20.2,Leaning
+Uttar Pradesh,118,BAHERI,GEN,Ataur Rehman,SP,51.5,True,Chhatra Pal Singh,BJP,46.7,4.8,Toss-up
+Uttar Pradesh,119,MEERGANJ,GEN,Dr. D. C. Verma,BJP,52.3,True,Sultan Beg,SP,46.7,5.6,Toss-up
+Uttar Pradesh,120,BHOJIPURA,GEN,Shazil Islam Ansari,SP,51.3,True,Bahoran Lal Maurya,BJP,47.1,4.2,Toss-up
+Uttar Pradesh,121,NAWABGANJ,GEN,Bhagwat Saran Gangwar,SP,54.3,False,Dr. M. P. Arya,BJP,44.9,9.4,Toss-up
+Uttar Pradesh,122,FARIDPUR,SC,Vijay Pal Singh,SP,53.6,False,Prof. Shyam Bihari Lal,BJP,44.6,9.0,Toss-up
+Uttar Pradesh,123,BITHARI CHAINPUR,GEN,Agam Kumar Maurya,SP,54.8,False,Dr. Raghavendra Sharma,BJP,44.4,10.4,Leaning
+Uttar Pradesh,124,BAREILLY CITY,GEN,Dr Arun Kumar,BJP,53.1,True,Rajesh Kumar Agarwal,SP,46.4,6.7,Toss-up
+Uttar Pradesh,125,BAREILLY CANTONMENT,GEN,Supriya Aron,SP,52.8,False,Sanjeev Agarwal,BJP,46.5,6.3,Toss-up
+Uttar Pradesh,126,AONLA,GEN,Pt. Radha Krishan Sharma,SP,49.9,False,Dharmpal Singh,BJP,49.2,0.7,Toss-up
+Uttar Pradesh,127,PILIBHIT,GEN,Shailendra Singh Gangwar,SP,54.1,False,Sanjay Singh Gangwar,BJP,45.0,9.1,Toss-up
+Uttar Pradesh,128,BARKHERA,GEN,Jaydrath Urf Pravaktanand,BJP,65.4,True,Hemraj Verma,SP,34.3,31.1,Likely
+Uttar Pradesh,129,PURANPUR,SC,Arti,SP,49.7,False,Baburam,BJP,49.4,0.3,Toss-up
+Uttar Pradesh,130,BISALPUR,GEN,Vivek Kumar Verma,BJP,62.2,True,Divya Gangwar,SP,35.0,27.2,Leaning
+Uttar Pradesh,131,KATRA,GEN,Rajesh Yadav,SP,48.8,False,Veer Vikram Singh,BJP,45.8,3.0,Toss-up
+Uttar Pradesh,132,JALALABAD,GEN,Neeraj Nalinish,SP,53.5,False,Hari Prakash Verma,BJP,45.0,8.5,Toss-up
+Uttar Pradesh,133,TILHAR,GEN,Roshan Lal Verma,SP,54.5,False,Salona Kushwaha,BJP,45.0,9.5,Toss-up
+Uttar Pradesh,134,POWAYAN,SC,Chetram,BJP,58.0,True,Upendra Pal Singh,SP,40.7,17.3,Leaning
+Uttar Pradesh,135,SHAHJAHANPUR,GEN,Tanveer Khan,SP,51.3,False,Suresh Kumar Khanna,BJP,47.7,3.6,Toss-up
+Uttar Pradesh,136,DADRAUL,GEN,Avadhesh Kumar Verma,SP,50.0,False,Arvind Kumar Singh,BJP,48.6,1.4,Toss-up
+Uttar Pradesh,137,PALIA,GEN,Harvinder Kumar Sahni Alias Romi Sahni,BJP,56.3,True,Pritinder Singh Kakku,SP,42.2,14.1,Leaning
+Uttar Pradesh,138,NIGHASAN,GEN,Shashank Verma,BJP,55.7,True,R S Kushwaha,SP,42.7,13.0,Leaning
+Uttar Pradesh,139,GOLA GOKRANNATH,GEN,Aman Giri,BJP,55.4,True,Vinay Tiwari,SP,43.6,11.8,Leaning
+Uttar Pradesh,140,SRINAGAR,SC,Ram Sharan,SP,54.8,False,Manju Tyagi,BJP,43.8,11.0,Leaning
+Uttar Pradesh,141,DHAUREHRA,GEN,Vinod Shankar,BJP,50.0,True,Varun Singh,SP,49.4,0.6,Toss-up
+Uttar Pradesh,142,LAKHIMPUR,GEN,Utkarsh Verma Madhur,SP,54.0,False,Yogesh Verma,BJP,45.5,8.5,Toss-up
+Uttar Pradesh,143,KASTA,SC,Suneel Kumar Lala,SP,55.4,False,Saurabh Singh,BJP,43.2,12.2,Leaning
+Uttar Pradesh,144,MOHAMMADI,GEN,Daud Ahmad,SP,57.9,False,Lokendra Pratap Singh,BJP,40.4,17.5,Leaning
+Uttar Pradesh,145,MAHOLI,GEN,Anoop Kumar Gupta,SP,52.5,False,Shashank Trivedi,BJP,46.5,6.0,Toss-up
+Uttar Pradesh,146,SITAPUR,GEN,Radhey Shyam Jaiswal,SP,51.6,False,Rakesh Rathour,BJP,47.0,4.6,Toss-up
+Uttar Pradesh,147,HARGAON,SC,Suresh Rahi,BJP,54.6,True,Ramhet Bharti,SP,44.6,10.0,Toss-up
+Uttar Pradesh,148,LAHARPUR,GEN,Anil Kumar Verma,SP,53.0,True,Suneel Verma,BJP,45.8,7.2,Toss-up
+Uttar Pradesh,149,BISWAN,GEN,Afzaal Kausar,SP,54.2,False,Nirmal Verma,BJP,45.0,9.2,Toss-up
+Uttar Pradesh,150,SEVATA,GEN,Mahendra Kumar Singh,SP,51.9,False,Gyan Tiwari,BJP,47.5,4.4,Toss-up
+Uttar Pradesh,151,MAHMUDABAD,GEN,Narendra Singh Verma,SP,52.9,False,Asha Maurya,BJP,45.9,7.0,Toss-up
+Uttar Pradesh,152,SIDHAULI,SC,Dr. Hargovind Bhargava,SP,55.3,False,Manish Rawat,BJP,42.5,12.8,Leaning
+Uttar Pradesh,153,MISRIKH,SC,Ramkrishna Bhargava,BJP,58.3,True,Manoj Kumar Rajvanshi,SBSP,40.1,18.2,Leaning
+Uttar Pradesh,154,SAWAIJPUR,GEN,Madhavendra Pratap Singh,BJP,51.2,True,Padamrag Singh Yadav,SP,48.3,2.9,Toss-up
+Uttar Pradesh,155,SHAHABAD,GEN,Mohd Asif Khan,SP,53.6,False,Rajni Tiwari,BJP,44.2,9.4,Toss-up
+Uttar Pradesh,156,HARDOI,GEN,Nitin Agarwal,BJP,54.3,True,Anil Verma,SP,45.1,9.2,Toss-up
+Uttar Pradesh,157,GOPAMAU,SC,Rajeshwari,SP,53.8,False,Shyam Prakash,BJP,44.3,9.5,Toss-up
+Uttar Pradesh,158,SANDI,SC,Usha Verma,SP,51.8,False,Prabhash Kumar,BJP,45.9,5.9,Toss-up
+Uttar Pradesh,159,BILGRAM - MALANWAN,GEN,Ashish Kumar Singh 'Ashu',BJP,48.4,True,Brijesh Kumar Verma,SP,39.6,8.8,Toss-up
+Uttar Pradesh,160,BALAMAU,SC,Rampal Verma,BJP,52.9,True,Rambali Verma,SP,44.5,8.4,Toss-up
+Uttar Pradesh,161,SANDILA,GEN,Alka Singh,BJP,88.7,True,Abdul Mannan,BSP,8.8,79.9,Likely
+Uttar Pradesh,162,BANGARMAU,GEN,Dr. Munna,SP,49.8,False,Shrikant Katiyar,BJP,48.5,1.3,Toss-up
+Uttar Pradesh,163,SAFIPUR,SC,Bamba Lal,BJP,54.4,True,Sudhir Kumar,SP,44.0,10.4,Leaning
+Uttar Pradesh,164,MOHAN,SC,Brajesh Kumar,BJP,55.9,True,Dr. Anchal,SP,43.3,12.6,Leaning
+Uttar Pradesh,165,UNNAO,GEN,Pankaj Gupta,BJP,54.1,True,Abhinav Kumar,SP,45.4,8.7,Toss-up
+Uttar Pradesh,166,BHAGWANT NAGAR,GEN,Ashutosh Shukla,BJP,54.0,True,Ankit Parihar,SP,44.8,9.2,Toss-up
+Uttar Pradesh,167,PURWA,GEN,Anil Kumar Singh,BJP,54.5,True,Uday Raj,SP,44.8,9.7,Toss-up
+Uttar Pradesh,168,MALIHABAD,SC,Surendra Kumar,SP,57.3,False,Jai Devi,BJP,41.0,16.3,Leaning
+Uttar Pradesh,169,BAKSHI KAA TALAB,GEN,Gomti Yadav,SP,51.1,False,Yogesh Shukla,BJP,48.0,3.1,Toss-up
+Uttar Pradesh,170,SAROJINI NAGAR,GEN,Rajeshwar Singh,BJP,56.2,True,Abhishek Mishra,SP,42.9,13.3,Leaning
+Uttar Pradesh,171,LUCKNOW WEST,GEN,Armaan Khan,SP,55.2,True,Anjani Kumar Srivastava,BJP,43.2,12.0,Leaning
+Uttar Pradesh,172,LUCKNOW NORTH,GEN,Dr. Neeraj Bora,BJP,50.2,True,Pooja Shukla,SP,49.3,0.9,Toss-up
+Uttar Pradesh,173,LUCKNOW EAST,GEN,O. P. Srivastava,BJP,55.3,True,Anurag Singh Bhadouriya,SP,27.1,28.2,Leaning
+Uttar Pradesh,174,LUCKNOW CENTRAL,GEN,Ravidas Mehrotra,SP,56.6,True,Rajnish Kumar Gupta,BJP,42.1,14.5,Leaning
+Uttar Pradesh,175,LUCKNOW CANTONMENT,GEN,Brajesh Pathak,BJP,58.1,True,Surendra Singh Gandhi 'Raju Gandhi',SP,40.7,17.4,Leaning
+Uttar Pradesh,176,MOHANLALGANJ,SC,Sushila Saroj,SP,50.8,False,Amresh Kumar,BJP,47.3,3.5,Toss-up
+Uttar Pradesh,177,BACHHRAWAN,SC,Shyam Sunder,SP,49.0,True,Laxmikant,AD(S),26.9,22.1,Leaning
+Uttar Pradesh,178,TILOI,GEN,Mayankeshwar Sharan Singh,BJP,49.3,True,Mohd Naim,SP,44.6,4.7,Toss-up
+Uttar Pradesh,179,HARCHANDPUR,GEN,Rahul Rajpoot,SP,52.5,True,Rakesh Singh,BJP,40.5,12.0,Leaning
+Uttar Pradesh,180,RAE BARELI,GEN,Ram Pratap Yadav,SP,53.1,False,Aditi Singh,BJP,41.6,11.5,Leaning
+Uttar Pradesh,181,SALON,SC,Jagdish Prasad,SP,52.0,False,Ashok Kumar,BJP,41.7,10.3,Leaning
+Uttar Pradesh,182,SARENI,GEN,Dhirendra Bahadur Singh,BJP,41.9,False,Devendra Pratap Singh,SP,39.4,2.5,Toss-up
+Uttar Pradesh,183,UNCHAHAR,GEN,Manoj Kumar Pandey,SP,51.6,True,Amarpal Maurya,BJP,46.1,5.5,Toss-up
+Uttar Pradesh,184,JAGDISHPUR,SC,Suresh Kumar,BJP,53.2,True,Vimlesh Kumari,SP,27.0,26.2,Leaning
+Uttar Pradesh,185,GAURIGANJ,GEN,Chandra Prakash Mishra Matiyari,BJP,47.4,False,Rakesh Pratap Singh,SP,41.8,5.6,Toss-up
+Uttar Pradesh,186,AMETHI,GEN,Maharaji Prajapati,SP,55.2,True,Dr.Sanjay Sinh,BJP,39.0,16.2,Leaning
+Uttar Pradesh,187,ISAULI,GEN,Mohd Tahir Khan,SP,44.6,True,Om Prakash Pandey,BJP,44.6,0.0,Toss-up
+Uttar Pradesh,188,SULTANPUR,GEN,Anoop Sanda,SP,53.6,False,Vinod Singh,BJP,44.9,8.7,Toss-up
+Uttar Pradesh,189,SADAR,GEN,Arun Verma,SP,55.5,False,Raj Prasad Upadhyay,BJP,43.4,12.1,Leaning
+Uttar Pradesh,190,LAMBHUA,GEN,Santosh Pandey,SP,48.9,False,Sitaram Verma,BJP,48.2,0.7,Toss-up
+Uttar Pradesh,191,KADIPUR,SC,Rajesh Kumar Gautam,BJP,52.1,True,Bhagelu Ram,SP,46.8,5.3,Toss-up
+Uttar Pradesh,192,KAIMGANJ,SC,Sarvesh Ambedkar,SP,57.2,False,Dr. Surabhi,AD(S),42.2,15.0,Leaning
+Uttar Pradesh,193,AMRITPUR,GEN,Sushil Kumar Shakya,BJP,56.3,True,Dr. Jitendra Singh Yadav,SP,42.9,13.4,Leaning
+Uttar Pradesh,194,FARRUKHABAD,GEN,Major Sunil Dutt Dwivedi,BJP,53.6,True,Suman Shakya,SP,46.0,7.6,Toss-up
+Uttar Pradesh,195,BHOJPUR,GEN,Arshad Jamal Siddiqui,SP,50.3,False,Nagendra Singh Rathour,BJP,49.3,1.0,Toss-up
+Uttar Pradesh,196,CHHIBRAMAU,GEN,Arvind Singh Yadav,SP,57.4,False,Archana Pandey,BJP,41.5,15.9,Leaning
+Uttar Pradesh,197,TIRWA,GEN,Anil Kumar Pal,SP,56.8,False,Kailash Rajput,BJP,42.6,14.2,Leaning
+Uttar Pradesh,198,KANNAUJ,SC,Anil Kumar Doharey,SP,54.4,False,Asim Arun,BJP,45.0,9.4,Toss-up
+Uttar Pradesh,199,JASWANTNAGAR,GEN,Shivpal Singh Yadav,SP,71.8,True,Vivek Shakya,BJP,27.3,44.5,Likely
+Uttar Pradesh,200,ETAWAH,GEN,Sarvesh Kumar Shakya,SP,56.1,False,Sarita,BJP,41.6,14.5,Leaning
+Uttar Pradesh,201,BHARTHANA,SC,Raghvendra Kumar Singh,SP,50.4,True,Siddharth Shanker,BJP,47.5,2.9,Toss-up
+Uttar Pradesh,202,BIDHUNA,GEN,Rekha Verma,SP,52.6,True,Riya Shakya,BJP,45.8,6.8,Toss-up
+Uttar Pradesh,203,DIBIYAPUR,GEN,Pradeep Kumar Yadav,SP,57.8,True,Lakhan Singh Rajput,BJP,40.8,17.0,Leaning
+Uttar Pradesh,204,AURAIYA,SC,Jitendra Kumar Dohare,SP,50.9,False,Gudiya Katheriya,BJP,48.0,2.9,Toss-up
+Uttar Pradesh,205,RASULABAD,SC,Poonam Sankhwar,BJP,50.8,True,Kamlesh Chandra Diwakar,SP,48.4,2.4,Toss-up
+Uttar Pradesh,206,AKBARPUR - RANIYA,GEN,Dr. Ram Prakash Kushwaha,SP,52.3,False,Pratibha Shukla,BJP,46.4,5.9,Toss-up
+Uttar Pradesh,207,SIKANDRA,GEN,Ajit Singh Pal,BJP,56.6,True,Prabhakar Pandey,SP,41.8,14.8,Leaning
+Uttar Pradesh,208,BHOGNIPUR,GEN,Narendra Pal Singh,SP,50.4,False,Rakesh Sachan,BJP,45.6,4.8,Toss-up
+Uttar Pradesh,209,BILAUR,SC,Mohit Sonkar,BJP,55.5,True,Rachna Singh,SP,43.6,11.9,Leaning
+Uttar Pradesh,210,BITHOOR,GEN,Abhijeet Singh,BJP,51.7,True,Munindra Shukla,SP,47.4,4.3,Toss-up
+Uttar Pradesh,211,KALYANPUR,GEN,Neelima Katiyar,BJP,55.1,True,Satish Kumar Nigam,SP,44.4,10.7,Leaning
+Uttar Pradesh,212,GOVIND NAGAR,GEN,Surendra Maithani,BJP,63.1,True,Vikas Yadav,SP,28.6,34.5,Likely
+Uttar Pradesh,213,SISAMAU,GEN,Naseem Solanki,SP,54.8,True,Suresh Awasthi,BJP,42.9,11.9,Leaning
+Uttar Pradesh,214,ARYANAGAR,GEN,Amitabh Bajpai,SP,54.7,True,Suresh Awasthi,BJP,42.4,12.3,Leaning
+Uttar Pradesh,215,KIDWAI NAGAR,GEN,Mahesh Kumar Trivedi,BJP,61.0,True,Abhimanyu,SP,20.1,40.9,Likely
+Uttar Pradesh,216,KANPUR CANTONMENT,GEN,Mohammad Hasan,SP,54.8,True,Raghunandan Singh Bhadauriya,BJP,39.5,15.3,Leaning
+Uttar Pradesh,217,MAHARAJPUR,GEN,Satish Mahana,BJP,62.3,True,Fateh Bahadur Singh Gill,SP,37.4,24.9,Leaning
+Uttar Pradesh,218,GHATAMPUR,SC,Bhagwati Prasad,SP,50.7,False,Saroj,AD(S),47.0,3.7,Toss-up
+Uttar Pradesh,219,MADHOGARH,GEN,Raghvendra Pratap Singh,SP,46.9,False,Mool Chandra Singh,BJP,45.3,1.6,Toss-up
+Uttar Pradesh,220,KALPI,GEN,Vinod Chaturvedi,SP,55.8,True,Chhote Singh,NINSHAD,25.7,30.1,Likely
+Uttar Pradesh,221,ORAI,SC,Dayashankar Verma,SP,50.2,False,Gauri Shankar,BJP,48.1,2.1,Toss-up
+Uttar Pradesh,222,BABINA,GEN,Rajeev Singh ''Parichha'',BJP,53.6,True,Yashpal Singh Yadav,SP,45.6,8.0,Toss-up
+Uttar Pradesh,223,JHANSI NAGAR,GEN,Ravi Sharma,BJP,68.2,True,Sita Ram Kushwaha,SP,30.5,37.7,Likely
+Uttar Pradesh,224,MAURANIPUR,SC,Tilak Chandra Ahirwar,SP,53.6,False,Rashmi Arya,AD(S),45.6,8.0,Toss-up
+Uttar Pradesh,225,GARAUTHA,GEN,Jawahar Lal Rajput,BJP,53.6,True,Deep Narayan Singh (Deepak Yadav),SP,45.8,7.8,Toss-up
+Uttar Pradesh,226,LALITPUR,GEN,Ramratan Kushwaha,BJP,71.4,True,Ramesh Prasad,SP,25.3,46.1,Likely
+Uttar Pradesh,227,MEHRONI,SC,Manohar Lal,BJP,69.6,True,Ram Vilas,SP,26.7,42.9,Likely
+Uttar Pradesh,228,HAMIRPUR,GEN,Dr. Manoj Kumar,BJP,52.3,True,Ram Prakash,SP,41.7,10.6,Leaning
+Uttar Pradesh,229,RATH,SC,Manisha,BJP,62.5,True,Chandrawati Verma,SP,36.3,26.2,Leaning
+Uttar Pradesh,230,MAHOBA,GEN,Rakesh Kumar Goswami,BJP,56.7,True,Manoj Tiwari,SP,40.0,16.7,Leaning
+Uttar Pradesh,231,CHARKHARI,GEN,Brijbhushan Rajput,BJP,59.4,True,Ramjeevan,SP,38.0,21.4,Leaning
+Uttar Pradesh,232,TINDWARI,GEN,Ramkesh Nishad,BJP,52.9,True,Brajesh Kumar Prajapati,SP,45.8,7.1,Toss-up
+Uttar Pradesh,233,BABERU,GEN,Vishambhar Singh Yadav,SP,52.3,True,Ajay Kumar,BJP,44.1,8.2,Toss-up
+Uttar Pradesh,234,NARAINI,SC,Kiran Verma,SP,51.1,False,Ommani Varma,BJP,44.5,6.6,Toss-up
+Uttar Pradesh,235,BANDA,GEN,Manjula Singh,SP,52.8,False,Prakash Dwivedi,BJP,44.8,8.0,Toss-up
+Uttar Pradesh,236,CHITRAKOOT,GEN,Anil Kumar Anil Pradhan,SP,57.5,True,Chandrika Prasad Upadhyay,BJP,40.4,17.1,Leaning
+Uttar Pradesh,237,MANIKPUR,GEN,Veer Singh Patel,SP,59.1,False,Avinash Chandra Dwivedi,AD(S),34.4,24.7,Leaning
+Uttar Pradesh,238,JAHANABAD,GEN,Madan Gopal,SP,52.3,False,Rajendra Singh Patel,BJP,46.4,5.9,Toss-up
+Uttar Pradesh,239,BINDKI,GEN,Rameshwar Dayal,SP,62.9,False,Jay Kumar Singh Jaiki,AD(S),34.9,28.0,Leaning
+Uttar Pradesh,240,FATEHPUR,GEN,Chandra Prakash,SP,52.4,True,Vikram Singh,BJP,46.3,6.1,Toss-up
+Uttar Pradesh,241,AYAH SHAH,GEN,Vishambhar Prasad Nishad,SP,51.2,False,Vikas Gupta,BJP,48.3,2.9,Toss-up
+Uttar Pradesh,242,HUSAINGANJ,GEN,Usha Maurya,SP,60.8,True,Ranvendra Pratap Singh,BJP,37.8,23.0,Leaning
+Uttar Pradesh,243,KHAGA,SC,Ramthirth Paramhans,SP,55.8,False,Krishna Paswan,BJP,42.7,13.1,Leaning
+Uttar Pradesh,244,RAMPUR KHAS,GEN,Nagesh Pratap Singh Urf Chhote Sarkar,BJP,49.8,False,"Aradhana Mishra, Mona",INC,49.5,0.3,Toss-up
+Uttar Pradesh,245,BABAGANJ,SC,Girish Chandra,SP,43.8,False,Vinod Kumar,JDL,38.9,4.9,Toss-up
+Uttar Pradesh,246,KUNDA,GEN,Gulshan Yadav,SP,43.5,False,Raghuraj Pratap Singh,JDL,36.6,6.9,Toss-up
+Uttar Pradesh,247,BISHWAVNATHGANJ,GEN,Saurabh Singh,SP,50.7,False,Jeet Lal,AD(S),43.5,7.2,Toss-up
+Uttar Pradesh,248,PRATAPGARH,GEN,Rajendra Kumar,BJP,64.2,True,Krishna Patel,Apna Dal (Kamerawadi),33.3,30.9,Likely
+Uttar Pradesh,249,PATTI,GEN,Ram Singh,SP,61.6,True,Rajendra Pratap Singh Urf Moti,BJP,37.4,24.2,Leaning
+Uttar Pradesh,250,RANIGANJ,GEN,Abhay Kumar Alias Dhiraj Ojha,BJP,50.0,False,Rakesh Kumar Verma Alias Dr. R. K. Verma,SP,48.1,1.9,Toss-up
+Uttar Pradesh,251,SIRATHU,GEN,Dr. Pallavi Patel,SP,56.0,True,Keshav Prasad Maurya,BJP,42.4,13.6,Leaning
+Uttar Pradesh,252,MANJHANPUR,SC,Indrajeet Saroj,SP,60.3,True,Lal Bahadur,BJP,38.6,21.7,Leaning
+Uttar Pradesh,253,CHAIL,GEN,Pooja Pal,SP,64.5,True,Nagendra Pratap Singh Patel,AD(S),34.1,30.4,Likely
+Uttar Pradesh,254,PHAPHAMAU,GEN,Ansar Ahmad,SP,55.6,False,Guru Prasad Maurya,BJP,42.8,12.8,Leaning
+Uttar Pradesh,255,SORAON,SC,Geeta Shastri (Pasi),SP,59.3,True,Dr. Jamuna Prasad Saroj,AD(S),39.4,19.9,Leaning
+Uttar Pradesh,256,PHULPUR,GEN,Mohd Mujtaba Siddiqui,SP,52.3,False,Deepak Patel,BJP,45.0,7.3,Toss-up
+Uttar Pradesh,257,PRATAPPUR,GEN,Vijama Yadav,SP,62.3,True,Rakesh Dhar Tripathi,AD(S),36.2,26.1,Leaning
+Uttar Pradesh,258,HANDIA,GEN,Hakim Lal Bind,SP,58.0,True,Prashant Kumar Singh Rahul,NINSHAD,40.8,17.2,Leaning
+Uttar Pradesh,259,MEJA,GEN,Sandeep Singh,SP,50.7,True,Neelam Karvariya,BJP,46.8,3.9,Toss-up
+Uttar Pradesh,260,KARACHHANA,GEN,Ujjwal Raman Singh,SP,54.6,False,Piyush Ranjan Nishad,BJP,44.0,10.6,Leaning
+Uttar Pradesh,261,ALLAHABAD WEST,GEN,Sidharth Nath Singh,BJP,51.4,True,Richa Singh,SP,48.3,3.1,Toss-up
+Uttar Pradesh,262,ALLAHABAD NORTH,GEN,Harshvardhan Bajpai,BJP,60.8,True,Sandeep Yadav,SP,33.2,27.6,Leaning
+Uttar Pradesh,263,ALLAHABAD SOUTH,GEN,Nand Gopal Gupta Nandi,BJP,52.0,True,Raish Chandra Shukla,SP,47.6,4.4,Toss-up
+Uttar Pradesh,264,BARA,SC,Ajay,SP,65.0,False,Vachaspati,AD(S),34.0,31.0,Likely
+Uttar Pradesh,265,KORAON,SC,Ram Deo,SP,49.4,False,Raj Mani,BJP,45.7,3.7,Toss-up
+Uttar Pradesh,266,KURSI,GEN,Rakesh Kumar Verma,SP,56.9,False,Sakendra Pratap,BJP,39.6,17.3,Leaning
+Uttar Pradesh,267,RAM NAGAR,GEN,Fareed Mahfooz Kidwai,SP,50.5,True,Sharad Kumar Awasthi,BJP,47.5,3.0,Toss-up
+Uttar Pradesh,268,BARABANKI,GEN,Dharmraj Singh Yadav,SP,60.4,True,Dr. Ramkumari Maurya,BJP,38.4,22.0,Leaning
+Uttar Pradesh,269,ZAIDPUR,SC,Gaurav Kumar,SP,49.3,True,Ambrish Rawat,BJP,39.6,9.7,Toss-up
+Uttar Pradesh,270,DARIYABAD,GEN,Arvind Kumar Singh Gope,SP,50.1,False,Satish Chandra Sharma,BJP,49.4,0.7,Toss-up
+Uttar Pradesh,271,RUDAULI,GEN,Ram Chandra Yadav,BJP,55.6,True,Anand Sen,SP,41.2,14.4,Leaning
+Uttar Pradesh,272,HAIDERGARH,SC,Ram Magan,SP,50.3,False,Dinesh Rawat,BJP,49.0,1.3,Toss-up
+Uttar Pradesh,273,MILKIPUR,SC,Chandrabhanu Paswan,BJP,58.3,True,Ajit Prasad,SP,40.3,18.0,Leaning
+Uttar Pradesh,274,BIKAPUR,GEN,Firoz Khan,SP,56.2,False,Amit Singh Chauhan,BJP,43.2,13.0,Leaning
+Uttar Pradesh,275,AYODHYA,GEN,Tej Narayan,SP,54.1,False,Ved Prakash,BJP,45.3,8.8,Toss-up
+Uttar Pradesh,276,GOSHAINGANJ,GEN,Abhay Singh,SP,57.2,True,Arti Tiwari,BJP,40.7,16.5,Leaning
+Uttar Pradesh,277,KATEHARI,GEN,Dharmraj Nishad,BJP,42.9,True,Shobhawati Verma,SP,38.3,4.6,Toss-up
+Uttar Pradesh,278,TANDA,GEN,Ram Murti Verma,SP,60.9,True,Kapil Deo,BJP,36.6,24.3,Leaning
+Uttar Pradesh,279,ALAPUR,SC,Tribhuwan Dutt,SP,52.7,True,Triveniram,BJP,40.6,12.1,Leaning
+Uttar Pradesh,280,JALALPUR,GEN,Rakesh Pandey,SP,48.6,True,Subash Chandra Rai,BJP,37.3,11.3,Leaning
+Uttar Pradesh,281,AKBARPUR,GEN,Ram Achal Rajbhar,SP,55.3,True,Dharmraj Nishad,BJP,39.4,15.9,Leaning
+Uttar Pradesh,282,BALHA,SC,Akshaybar Nath Kanaujiya,SP,55.7,False,Saroj Sonkar,BJP,43.2,12.5,Leaning
+Uttar Pradesh,283,NANPARA,GEN,Madhuri Verma,SP,59.8,False,Ram Niwas Verma,AD(S),39.7,20.1,Leaning
+Uttar Pradesh,284,MATERA,GEN,Mariya,SP,56.5,True,Arun Veer Singh,BJP,42.8,13.7,Leaning
+Uttar Pradesh,285,MAHSI,GEN,Sureshwar Singh,BJP,51.6,True,Krishna Kumar Ojha,SP,48.2,3.4,Toss-up
+Uttar Pradesh,286,BAHRAICH,GEN,Yasar Shah,SP,58.7,False,Anupma Jaiswal,BJP,40.8,17.9,Leaning
+Uttar Pradesh,287,PAYAGPUR,GEN,Mukesh Srivastava,SP,60.3,False,Subhash Tripathi,BJP,39.3,21.0,Leaning
+Uttar Pradesh,288,KAISERGANJ,GEN,Anand Kumar,SP,54.1,True,Gaurav Verma,BJP,44.9,9.2,Toss-up
+Uttar Pradesh,289,BHINGA,GEN,Indrani Devi,SP,56.2,True,Padam Sen Chaudhary,BJP,41.5,14.7,Leaning
+Uttar Pradesh,290,SHRAWASTI,GEN,Mohhamad Aslam Rainee,SP,57.9,False,Ram Feran,BJP,41.3,16.6,Leaning
+Uttar Pradesh,291,TULSIPUR,GEN,Kailash Nath,BJP,52.8,True,Abdul Mashhood Khan,SP,36.9,15.9,Leaning
+Uttar Pradesh,292,GAINSARI,GEN,Rakesh Kumar Yadav,SP,56.6,True,"Shailesh Kumar Singh ""Shailu""",BJP,40.3,16.3,Leaning
+Uttar Pradesh,293,UTRAULA,GEN,Rampratap Verma Urf Shashikant Verma,BJP,53.0,True,Hasib Khan,SP,43.6,9.4,Toss-up
+Uttar Pradesh,294,BALRAMPUR,SC,Jagram Paswan,SP,53.6,False,Paltoo Ram,BJP,45.0,8.6,Toss-up
+Uttar Pradesh,295,MEHNAUN,GEN,Vinay Kumar,BJP,55.3,True,Nandita Shukla,SP,44.4,10.9,Leaning
+Uttar Pradesh,296,GONDA,GEN,Suraj Singh,SP,52.8,False,Prateek Bhushan Singh,BJP,46.9,5.9,Toss-up
+Uttar Pradesh,297,KATRABAZAR,GEN,Bawan Singh,BJP,51.3,True,Baijnath,SP,48.4,2.9,Toss-up
+Uttar Pradesh,298,COLONELGANJ,GEN,Ajay,BJP,57.5,True,Yogesh Pratap Singh Urf Yogesh Bhaiya,SP,42.2,15.3,Leaning
+Uttar Pradesh,299,TARABGANJ,GEN,Prem Nrayan Pandey,BJP,64.8,True,Ram Bhajan Chaubey,SP,34.9,29.9,Leaning
+Uttar Pradesh,300,MANKAPUR,SC,Ramapati Shastri,BJP,59.5,True,Ramesh Chandra,SP,40.1,19.4,Leaning
+Uttar Pradesh,301,GAURA,GEN,Prabhat Kumar Verma,BJP,54.6,True,Sanjay Kumar,SP,39.7,14.9,Leaning
+Uttar Pradesh,302,SHOHRATGARH,GEN,Vinay Verma,AD(S),66.5,True,Prem Chandra,SBSP,27.5,39.0,Likely
+Uttar Pradesh,303,KAPILVASTU,SC,Vijay Kumar,SP,50.8,False,Shyamdhani Rahi,BJP,48.5,2.3,Toss-up
+Uttar Pradesh,304,BANSI,GEN,Naveen,SP,49.9,False,Jai Pratap Singh,BJP,49.3,0.6,Toss-up
+Uttar Pradesh,305,ITWA,GEN,Mata Prasad Pandey,SP,50.4,True,Satish Chandra,BJP,48.4,2.0,Toss-up
+Uttar Pradesh,306,DOMARIAGANJ,GEN,Saiyada Khatoon,SP,55.8,True,Raghvendra Pratap Singh,BJP,42.8,13.0,Leaning
+Uttar Pradesh,307,HARRAIYA,GEN,Ajay Singh,BJP,48.1,True,Tarayambak Nath,SP,47.0,1.1,Toss-up
+Uttar Pradesh,308,CAPTAINGANJ,GEN,Kavindra Chaudhary,SP,64.9,True,Chandra Prakash Shukla,BJP,31.9,33.0,Likely
+Uttar Pradesh,309,RUDHAULI,GEN,Rajendra Prasad Chaudhary,SP,51.7,True,Sangeeta Devi Urf Sangeeta Pratap Jaiswal,BJP,45.4,6.3,Toss-up
+Uttar Pradesh,310,BASTI SADAR,GEN,Dayaram Chaudhary,BJP,50.6,False,Mahendra Nath Yadav,SP,47.2,3.4,Toss-up
+Uttar Pradesh,311,MAHADEVA,SC,Ravi,BJP,57.2,False,Dudhram,SBSP,38.4,18.8,Leaning
+Uttar Pradesh,312,MEHNDAWAL,GEN,Jay Chand,SP,57.4,False,Anil Kumar Tripathi,NINSHAD,37.7,19.7,Leaning
+Uttar Pradesh,313,KHALILABAD,GEN,Digvijay Narayan,SP,52.8,False,Ankur Tiwari,BJP,41.5,11.3,Leaning
+Uttar Pradesh,314,DHANGHATA,SC,Ganesh Chandra,BJP,54.7,True,Alagu Prasad,SBSP,38.1,16.6,Leaning
+Uttar Pradesh,315,PHARENDA,GEN,Bajrang Bahadur Singh,BJP,48.2,False,Virendra Chaudhary,INC,47.7,0.5,Toss-up
+Uttar Pradesh,316,NAUTANWA,GEN,Kunwar Kaushal Singh,SP,51.7,False,Rishi,NINSHAD,45.2,6.5,Toss-up
+Uttar Pradesh,317,SISWA,GEN,Premsagar Patel,BJP,62.8,True,Sushil Kumar Tibrewal,SP,35.1,27.7,Leaning
+Uttar Pradesh,318,MAHARAJGANJ,SC,Jay Mangal,BJP,89.6,True,Nirmesh Mangal,IND,8.1,81.5,Likely
+Uttar Pradesh,319,PANIARA,GEN,Gyanendra Singh,BJP,57.5,True,Krishnabhan,SP,40.8,16.7,Leaning
+Uttar Pradesh,320,CAIMPIYARGANJ,GEN,Fateh Bahadur,BJP,56.5,True,Kajal Nishad,SP,43.0,13.5,Leaning
+Uttar Pradesh,321,PIPRAICH,GEN,Mahendra Pal Singh,BJP,61.8,True,Amrendra Nishad,SP,36.7,25.1,Leaning
+Uttar Pradesh,322,GORAKHPUR URBAN,GEN,Adityanath,BJP,67.1,True,Subhawati Upendra Dutt Shukla,SP,32.3,34.8,Likely
+Uttar Pradesh,323,GORAKHPUR RURAL,GEN,Bipin Singh,BJP,55.1,True,Vijay Bahadur Yadav,SP,44.6,10.5,Leaning
+Uttar Pradesh,324,SAHAJANWA,GEN,Pradeep Shukla,BJP,57.9,True,Yashpal Singh Rawat,SP,41.1,16.8,Leaning
+Uttar Pradesh,325,KHAJANI,SC,Shriram Chauhan,BJP,57.5,True,Rupawati Beldar,SP,39.8,17.7,Leaning
+Uttar Pradesh,326,CHAURI-CHAURA,GEN,Sarvan Kumar Nishad,BJP,60.0,True,Brijesh Chandra Lal,SP,38.7,21.3,Leaning
+Uttar Pradesh,327,BANSGAON,SC,Dr. Vimlesh Paswan,BJP,59.7,True,Dr. Sanjay Kumar,SP,38.5,21.2,Leaning
+Uttar Pradesh,328,CHILLUPAR,GEN,Rajesh Tripathi,BJP,53.9,True,Vinay Shankar,SP,44.6,9.3,Toss-up
+Uttar Pradesh,329,KHADDA,GEN,Viveka Nand Pandey,NINSHAD,70.5,True,Vijay Pratap Kushwaha,IND,20.2,50.3,Likely
+Uttar Pradesh,330,PADRAUNA,GEN,Manish Kumar Urf Mantu,BJP,61.0,True,Vikrama Yadav,SP,38.3,22.7,Leaning
+Uttar Pradesh,331,TAMKUHI RAJ,GEN,Asim Kumar,BJP,65.1,True,Uday Narayan,SP,28.6,36.5,Likely
+Uttar Pradesh,332,FAZILNAGAR,GEN,Surendra Kumar Kushwaha,BJP,61.2,True,Swami Prasad Maurya,SP,37.9,23.3,Leaning
+Uttar Pradesh,333,KUSHINAGAR,GEN,Panchanand Pathak (P.N. Pathak),BJP,56.4,True,Rajesh Pratap Rao Urf Banti Bhaiya,SP,43.1,13.3,Leaning
+Uttar Pradesh,334,HATA,GEN,Mohan,BJP,64.1,True,Ranvijay Singh,SP,35.0,29.1,Leaning
+Uttar Pradesh,335,RAMKOLA,SC,Vinay Prakash Gond,BJP,78.2,True,Purnmasi Dehati,SBSP,20.3,57.9,Likely
+Uttar Pradesh,336,RUDRAPUR,GEN,Jai Prakash Nishad,BJP,60.6,True,Rambhual Nishad,SP,32.1,28.5,Leaning
+Uttar Pradesh,337,DEORIA,GEN,Shalabh Mani Tripathi,BJP,61.1,True,Ajay Pratap Singh Alias Pintu,SP,38.2,22.9,Leaning
+Uttar Pradesh,338,PATHARDEVA,GEN,Surya Pratap Shahi,BJP,57.2,True,Brahmashankar Tripathi,SP,41.7,15.5,Leaning
+Uttar Pradesh,339,RAMPUR KARKHANA,GEN,Surendra Chaurasia,BJP,52.4,True,Fasiha Manzar Ghazala Lari,SP,46.5,5.9,Toss-up
+Uttar Pradesh,340,BHATPAR RANI,GEN,Sabhakunwar,BJP,50.2,True,Ashutosh Upadhyay,SP,48.9,1.3,Toss-up
+Uttar Pradesh,341,SALEMPUR,SC,Bijaylaxmi Gautam,BJP,64.6,True,Manbodh Prasad,SBSP,33.5,31.1,Likely
+Uttar Pradesh,342,BARHAJ,GEN,Deepak Kumar Mishr,BJP,52.3,True,Murli Manohar Jaiswal,SP,46.8,5.5,Toss-up
+Uttar Pradesh,343,ATRAULIA,GEN,Dr. Sangram,SP,66.1,True,Prashant Singh,NINSHAD,32.4,33.7,Likely
+Uttar Pradesh,344,GOPALPUR,GEN,Nafees Ahmad,SP,57.9,True,Satyendra Rai,BJP,38.2,19.7,Leaning
+Uttar Pradesh,345,SAGRI,GEN,Hriday Narayan Singh Patel,SP,61.3,True,Bandana Singh,BJP,36.0,25.3,Leaning
+Uttar Pradesh,346,MUBARAKPUR,GEN,Akhilesh,SP,60.9,True,Arvind Jaiswal,BJP,36.1,24.8,Leaning
+Uttar Pradesh,347,AZAMGARH,GEN,Durga Prasad Yadav,SP,52.2,True,Akhilesh Kumar Mishra,BJP,44.6,7.6,Toss-up
+Uttar Pradesh,348,NIZAMABAD,GEN,Alam Badi,SP,56.9,True,Manoj,BJP,38.1,18.8,Leaning
+Uttar Pradesh,349,PHOOLPUR PAWAI,GEN,Ramakant,SP,62.4,True,Ram Surat,BJP,33.6,28.8,Leaning
+Uttar Pradesh,350,DIDARGANJ,GEN,Kamalkant,SP,55.9,True,Krishnamurari,BJP,40.6,15.3,Leaning
+Uttar Pradesh,351,LALGANJ,SC,Bechai,SP,56.7,True,Neelam,BJP,37.2,19.5,Leaning
+Uttar Pradesh,352,MEHNAGAR,SC,Puja,SP,54.2,True,Manjoo Saroj,BJP,41.6,12.6,Leaning
+Uttar Pradesh,353,MADHUBAN,GEN,Umesh Pandey,SP,51.0,False,Ram Bilash Chauhan,BJP,44.1,6.9,Toss-up
+Uttar Pradesh,354,GHOSI,GEN,Sudhakar Singh,SP,55.1,True,Dara Singh Chauhan,BJP,42.6,12.5,Leaning
+Uttar Pradesh,355,MOHAMMADABAD GOHNA,SC,Rajendra Kumar,SP,59.4,True,Poonam Saroj,BJP,36.2,23.2,Leaning
+Uttar Pradesh,356,MAU,GEN,Abbas Ansari,SBSP,54.2,True,Ashok Kumar Singh,BJP,43.6,10.6,Leaning
+Uttar Pradesh,357,BELTHARA ROAD,SC,Chhathu Ram,BJP,58.0,False,Hansu Ram,SBSP,38.1,19.9,Leaning
+Uttar Pradesh,358,RASRA,GEN,Mahendra,SBSP,42.4,False,Babban,BJP,31.2,11.2,Leaning
+Uttar Pradesh,359,SIKANDERPUR,GEN,Ziyauddin Rizvi,SP,57.7,True,Sanjay Yadav,BJP,38.5,19.2,Leaning
+Uttar Pradesh,360,PHEPHANA,GEN,Sangram Singh,SP,57.8,True,Upendra Tiwari,BJP,41.1,16.7,Leaning
+Uttar Pradesh,361,BALLIA NAGAR,GEN,Daya Shankar Singh,BJP,51.7,True,Narad Rai,SP,47.4,4.3,Toss-up
+Uttar Pradesh,362,BANSDIH,GEN,Ketakee Singh,BJP,52.5,True,Ram Govind,SP,46.8,5.7,Toss-up
+Uttar Pradesh,363,BAIRIA,GEN,Jai Prakash Anchal,SP,53.4,True,Anand Swarup Shukla,BJP,41.9,11.5,Leaning
+Uttar Pradesh,364,BADLAPUR,GEN,Omprakash Baba Dubey,SP,56.7,False,Ramesh Chandra Mishra,BJP,41.4,15.3,Leaning
+Uttar Pradesh,365,SHAHGANJ,GEN,Shailendra Yadav Lalai,SP,54.0,False,Ramesh,NINSHAD,43.1,10.9,Leaning
+Uttar Pradesh,366,JAUNPUR,GEN,Mohd. Arshad Khan,SP,53.1,False,Girish Chandra Yadav,BJP,44.7,8.4,Toss-up
+Uttar Pradesh,367,MALHANI,GEN,Lucky Yadav,SP,65.1,True,Dhananjay Singh,JD(U),34.1,31.0,Likely
+Uttar Pradesh,368,MUNGRA BADSHAHPUR,GEN,Pankaj,SP,51.8,True,Ajay Shankar Dubey,BJP,44.2,7.6,Toss-up
+Uttar Pradesh,369,MACHHLISHAHR,SC,Dr. Ragini,SP,50.8,True,Mehi Lal,BJP,44.9,5.9,Toss-up
+Uttar Pradesh,370,MARIAHU,GEN,Sushma Patel,SP,65.8,False,Dr R.K. Patel,AD(S),33.1,32.7,Likely
+Uttar Pradesh,371,ZAFRABAD,GEN,Dr. Harendra Prasad Singh,BJP,54.2,False,Jagdish Narayan,SBSP,42.4,11.8,Leaning
+Uttar Pradesh,372,KERAKAT,SC,Tufani Saroj,SP,51.3,True,Dinesh Chaudhary,BJP,45.1,6.2,Toss-up
+Uttar Pradesh,373,JAKHANIA,SC,Ramraj,BJP,53.3,False,Bedi,SBSP,44.4,8.9,Toss-up
+Uttar Pradesh,374,SAIDPUR,SC,Ankit Bharti,SP,56.0,True,Subhash Passi,BJP,41.5,14.5,Leaning
+Uttar Pradesh,375,GHAZIPUR,GEN,Jaikishan,SP,52.7,True,Dr. Sangeeta Balwant,BJP,43.3,9.4,Toss-up
+Uttar Pradesh,376,JANGIPUR,GEN,Virendra Kumar Yadav,SP,61.3,True,Ram Naresh Kushwaha,BJP,35.7,25.6,Leaning
+Uttar Pradesh,377,ZAHOORABAD,GEN,Kalicharan,BJP,48.7,False,Om Prakash Rajbhar,SBSP,48.2,0.5,Toss-up
+Uttar Pradesh,378,MOHAMMADABAD,GEN,Suhaib Alias Mannu Ansari,SP,57.6,True,Alka Rai,BJP,40.1,17.5,Leaning
+Uttar Pradesh,379,ZAMANIA,GEN,Om Prakash,SP,61.4,True,Sunita Singh,BJP,34.7,26.7,Leaning
+Uttar Pradesh,380,MUGHALSARAI,GEN,Chandra Shekhar Yadav,SP,54.3,False,Ramesh Jaiswal,BJP,43.5,10.8,Leaning
+Uttar Pradesh,381,SAKALDIHA,GEN,Prabhu Narayan Yadav,SP,56.4,True,Suryamuni Tiwari,BJP,40.4,16.0,Leaning
+Uttar Pradesh,382,SAIYADRAJA,GEN,Manoj Kumar,SP,56.2,False,Sushil Singh,BJP,41.4,14.8,Leaning
+Uttar Pradesh,383,CHAKIA,SC,Jitendra Kumar,SP,55.1,False,Kailash,BJP,42.4,12.7,Leaning
+Uttar Pradesh,384,PINDRA,GEN,Awadhesh Kumar Singh,BJP,69.9,True,Ajay,INC,23.0,46.9,Likely
+Uttar Pradesh,385,AJAGARA,SC,Tribhuwan Ram,BJP,55.6,True,Sunil Sonkar,SBSP,42.9,12.7,Leaning
+Uttar Pradesh,386,SHIVPUR,GEN,Anil Rajbhar,BJP,62.3,True,Arvind Rajbhar,SBSP,36.3,26.0,Leaning
+Uttar Pradesh,387,ROHANIYA,GEN,Dr. Sunil Patel,AD(S),65.4,True,Abhay Patel,Apna Dal (Kamerawadi),28.3,37.1,Likely
+Uttar Pradesh,388,VARANASI NORTH,GEN,Ravindra Jaiswal,BJP,56.3,True,Ashfaque,SP,43.3,13.0,Leaning
+Uttar Pradesh,389,VARANASI SOUTH,GEN,Kameshwar Alias Kishan Dixit,SP,50.4,False,Dr. Neelkanth Tiwari,BJP,48.8,1.6,Toss-up
+Uttar Pradesh,390,VARANASI CANTONMENT,GEN,Saurabh Srivastava,BJP,68.6,True,Pooja Yadav,SP,28.5,40.1,Likely
+Uttar Pradesh,391,SEVAPURI,GEN,Neel Ratan Singh,BJP,54.4,True,Surendra Singh Patel,SP,44.7,9.7,Toss-up
+Uttar Pradesh,392,BHADOHI,GEN,Zahid,SP,54.5,True,Ravindra Nath Tripathi,BJP,43.5,11.0,Leaning
+Uttar Pradesh,393,GYANPUR,GEN,Ram Kishore Bind,SP,61.8,False,Vipul Dubey,NINSHAD,34.7,27.1,Leaning
+Uttar Pradesh,394,AURAI,SC,Anjani,SP,59.5,False,Dinanath Bhashkar,BJP,38.4,21.1,Leaning
+Uttar Pradesh,395,CHHANBEY,SC,Kirti Kol,SP,57.8,False,Rinki Kol,AD(S),39.3,18.5,Leaning
+Uttar Pradesh,396,MIRZAPUR,GEN,Ratnakar Mishra,BJP,57.1,True,Kailash Chaursia,SP,41.5,15.6,Leaning
+Uttar Pradesh,397,MAJHAWAN,GEN,Dr. Jyoti Bind,SP,49.0,False,Shuchismita Maurya,BJP,32.9,16.1,Leaning
+Uttar Pradesh,398,CHUNAR,GEN,Anurag Singh,BJP,70.0,True,Ramashankar Prasad Singh,Apna Dal (Kamerawadi),26.3,43.7,Likely
+Uttar Pradesh,399,MARIHAN,GEN,Rama Shankar Singh,BJP,65.2,True,Ravindra Bahadur Singh Patel,SP,30.9,34.3,Likely
+Uttar Pradesh,400,GHORAWAL,GEN,Dr. Anil Kumar Maurya,BJP,49.9,True,Ramesh Chandra Dubey,SP,47.8,2.1,Toss-up
+Uttar Pradesh,401,ROBERTSGANJ,GEN,Avinash Kushwaha,SP,53.9,False,Bhupesh Chaubey,BJP,44.3,9.6,Toss-up
+Uttar Pradesh,402,OBRA,ST,Sanjeev Kumar,BJP,54.2,True,Arvind Kumar,SP,44.5,9.7,Toss-up
+Uttar Pradesh,403,DUDHI,ST,Vijay Singh,SP,51.0,True,Saravan Kumar,BJP,46.5,4.5,Toss-up
+Uttarakhand,1,PUROLA,SC,Durgeshwar Lal,BJP,52.1,True,Malchand,INC,47.9,4.2,Toss-up
+Uttarakhand,2,YAMUNOTRI,GEN,Deepak Bijalwan,INC,53.7,False,Kedar Singh,BJP,35.1,18.6,Leaning
+Uttarakhand,3,GANGOTRI,GEN,Suresh Singh Chauhan,BJP,50.9,True,Vijaypal Singh Sajwan,INC,48.0,2.9,Toss-up
+Uttarakhand,4,BADRINATH,GEN,Lakhapat Singh Butola,INC,55.8,True,Rajendra Singh Bhandari,BJP,43.9,11.9,Leaning
+Uttarakhand,5,THARALI,SC,Bhupal Ram Tamta,BJP,53.2,True,Dr. Jeet Ram,INC,46.5,6.7,Toss-up
+Uttarakhand,6,KARNPRAYAG,GEN,Mukesh Negi,INC,52.3,False,Anil Nautiyal,BJP,47.7,4.6,Toss-up
+Uttarakhand,7,KEDARNATH,GEN,Asha Nautiyal,BJP,52.5,True,Manoj Rawat,INC,40.8,11.7,Leaning
+Uttarakhand,8,RUDRAPRAYAG,GEN,Bharat Singh Chaudhary,BJP,55.2,True,Pradeep Prasad Thapliyal,INC,41.6,13.6,Leaning
+Uttarakhand,9,GHANSHALI,SC,Shakti Lal Shah,BJP,56.5,True,Dhani Lal Shah,INC,38.7,17.8,Leaning
+Uttarakhand,10,DEOPRAYAG,GEN,Mantri Prasad Naithani,INC,40.6,False,Vinod Kandari,BJP,37.2,3.4,Toss-up
+Uttarakhand,11,NARENDRANAGAR,GEN,Om Gopal,INC,60.2,False,Subodh Uniyal,BJP,39.6,20.6,Leaning
+Uttarakhand,12,PRATAPNAGAR,GEN,Vikram Singh Negi,INC,60.8,True,Vijay Singh Panwar,BJP,37.0,23.8,Leaning
+Uttarakhand,13,TEHRI,GEN,Dinesh Dhanai,Uttarakhand Janekta Party,39.0,False,Kishore Upadhyay,BJP,35.7,3.3,Toss-up
+Uttarakhand,14,DHANOLTI,GEN,Jot Singh Bisht,INC,48.1,False,Pritam Singh Panwar,BJP,46.9,1.2,Toss-up
+Uttarakhand,15,CHAKRATA,ST,Pritam Singh,INC,59.5,True,Ram Sharan Nautiyal,BJP,40.0,19.5,Leaning
+Uttarakhand,16,VIKASNAGAR,GEN,Nav Prabhat,INC,52.6,False,Munna Singh Chauhan,BJP,47.2,5.4,Toss-up
+Uttarakhand,17,SAHASPUR,GEN,Aryendra Sharma,INC,54.4,False,Sahdev Singh Pundir,BJP,45.5,8.9,Toss-up
+Uttarakhand,18,DHARAMPUR,GEN,Vinod Chamoli,BJP,51.5,True,Dinesh Agarwal,INC,48.5,3.0,Toss-up
+Uttarakhand,19,RAIPUR,GEN,Umesh Sharma Kau,BJP,64.2,True,Hira Singh Bisht,INC,35.5,28.7,Leaning
+Uttarakhand,20,RAJPUR ROAD,SC,Khajan Dass,BJP,57.9,True,Rajkumar,INC,41.6,16.3,Leaning
+Uttarakhand,21,DEHRADUN CANTT.,GEN,Savita Kapoor,BJP,65.4,True,Suryakant Dhasmana,INC,34.4,31.0,Likely
+Uttarakhand,22,MUSSOORIE,GEN,Ganesh Joshi,BJP,58.8,True,Godavari Thapli,INC,41.1,17.7,Leaning
+Uttarakhand,23,DOIWALA,GEN,Brij Bhushan Gairola,BJP,62.8,True,Gaurav (Ginni),INC,37.2,25.6,Leaning
+Uttarakhand,24,RISHIKESH,GEN,Prem Chand Aggarwal,BJP,57.0,True,Jayendra Chand Ramola,INC,39.0,18.0,Leaning
+Uttarakhand,25,HARDWAR,GEN,Madan Kaushik,BJP,53.7,True,Satpal Brahamchari,INC,46.3,7.4,Toss-up
+Uttarakhand,26,B.H.E.L. RANIPUR,GEN,Adesh Chauhan,BJP,50.2,True,Rajbir Singh Chauhan,INC,48.4,1.8,Toss-up
+Uttarakhand,27,JWALAPUR,SC,Er. Ravi Bahadur,INC,60.7,True,Suresh Rathore,BJP,37.8,22.9,Leaning
+Uttarakhand,28,BHAGWANPUR,SC,Mamta Rakesh,INC,52.4,True,Subodh Rakesh,BSP,30.4,22.0,Leaning
+Uttarakhand,29,JHABRERA,SC,Virendra Kumar,INC,65.0,True,Rajpal Singh,BJP,29.3,35.7,Likely
+Uttarakhand,30,PIRANKALIYAR,GEN,Furkan Ahmad,INC,60.1,True,Munish Kumar Saini,BJP,36.6,23.5,Leaning
+Uttarakhand,31,ROORKEE,GEN,Yashpal Rana,INC,61.7,False,Pradeep Batra,BJP,37.8,23.9,Leaning
+Uttarakhand,32,KHANPUR,GEN,Kunwarani Devyani Singh,BJP,58.2,False,Ravindra Singh,BSP,32.2,26.0,Leaning
+Uttarakhand,33,MANGLORE,GEN,Qazi Mohammad Nizamuddin,INC,47.4,True,Kartar Singh Bhadana,BJP,29.5,17.9,Leaning
+Uttarakhand,34,LAKSAR,GEN,Sanjay Gupta,BJP,38.2,False,Shahzad,BSP,36.9,1.3,Toss-up
+Uttarakhand,35,HARDWAR RURAL,GEN,Anupama Rawat,INC,59.7,True,Yatishwaranand,BJP,39.0,20.7,Leaning
+Uttarakhand,36,YAMKESHWAR,GEN,Renu Bisht,BJP,58.1,True,Shailendra Singh Rawat,INC,41.3,16.8,Leaning
+Uttarakhand,37,PAURI,SC,Rajkumar Pori,BJP,51.5,True,Naval Kishor,INC,48.3,3.2,Toss-up
+Uttarakhand,38,SRINAGAR,GEN,Ganesh Godiyal,INC,54.8,False,(Dr) Dhan Singh Rawat,BJP,43.1,11.7,Leaning
+Uttarakhand,39,CHAUBATTAKHAL,GEN,Satpal Maharaj,BJP,65.4,True,Keshar Singh,INC,34.1,31.3,Likely
+Uttarakhand,40,LANSDOWNE,GEN,Daleep Singh Rawat,BJP,57.5,True,Anukriti Gusain Rawat,INC,41.8,15.7,Leaning
+Uttarakhand,41,KOTDWAR,GEN,Surendra Singh Negi,INC,52.3,False,Ritu Khanduri Bhushan,BJP,46.4,5.9,Toss-up
+Uttarakhand,42,DHARCHULA,GEN,Harish Singh Dhami,INC,51.1,True,Dhan Singh Dhami (Dhan Da),BJP,48.9,2.2,Toss-up
+Uttarakhand,43,DIDIHAT,GEN,Pradeep Singh Pal,INC,48.6,False,Vishan Singh,BJP,47.9,0.7,Toss-up
+Uttarakhand,44,PITHORAGARH,GEN,Mayukh Mahar,INC,58.8,True,Chandra Pant,BJP,39.9,18.9,Leaning
+Uttarakhand,45,GANGOLIHAT,SC,Fakeer Ram,BJP,54.9,True,Khajan Chandra Guddu,INC,45.0,9.9,Toss-up
+Uttarakhand,46,KAPKOTE,GEN,Lalit Farswan,INC,55.9,False,Suresh Gariya,BJP,43.7,12.2,Leaning
+Uttarakhand,47,BAGESHWAR,SC,Basant Kumar,INC,56.6,False,Parwati Dass,BJP,43.4,13.2,Leaning
+Uttarakhand,48,DWARAHAT,GEN,Anil Singh Shahi,BJP,45.4,False,Madan Singh Bisht,INC,42.0,3.4,Toss-up
+Uttarakhand,49,SALT,GEN,Ranjeet Singh Rawat,INC,54.0,False,Mahesh Jeena,BJP,45.4,8.6,Toss-up
+Uttarakhand,50,RANIKHET,GEN,Karan Mahara,INC,56.4,False,Pramod Nainwal,BJP,43.4,13.0,Leaning
+Uttarakhand,51,SOMESHWAR,SC,Rajendra Barakoti,INC,51.6,False,Rekha Arya,BJP,48.4,3.2,Toss-up
+Uttarakhand,52,ALMORA,GEN,Manoj Tewari,INC,51.8,True,Kailash Sharma,BJP,48.2,3.6,Toss-up
+Uttarakhand,53,JAGESHWAR,GEN,Govind Singh Kunjwal,INC,50.4,False,Mohan Singh,BJP,49.5,0.9,Toss-up
+Uttarakhand,54,LOHAGHAT,GEN,Khushal Singh Adhikari,INC,61.1,True,Puran Singh Fartyal,BJP,38.9,22.2,Leaning
+Uttarakhand,55,CHAMPAWAT,GEN,Pushkar Singh Dhami,BJP,76.0,True,Nirmala Gahtori,INC,23.9,52.1,Likely
+Uttarakhand,56,LALKUWA,GEN,Dr. Mohan Singh Bisht,BJP,58.9,True,Harish Rawat,INC,41.0,17.9,Leaning
+Uttarakhand,57,BHIMTAL,GEN,Ram Singh Kaira,BJP,51.6,True,Dan Singh Bhandari,INC,44.6,7.0,Toss-up
+Uttarakhand,58,NAINITAL,SC,Sarita Arya,BJP,52.5,True,Sanjeev Arya,INC,47.3,5.2,Toss-up
+Uttarakhand,59,HALDWANI,GEN,Sumit Hridayesh,INC,59.4,True,Dr. Jogender Pal Singh Rautela,BJP,40.6,18.8,Leaning
+Uttarakhand,60,KALADHUNGI,GEN,Banshidhar Bhagat,BJP,58.8,True,Mahesh Chandra,INC,41.1,17.7,Leaning
+Uttarakhand,61,RAMNAGAR,GEN,Mahendra Singh Pal,INC,53.5,False,Diwan Singh Bisht,BJP,44.4,9.1,Toss-up
+Uttarakhand,62,JASPUR,GEN,Adesh Singh Chauhan,INC,59.1,True,Dr. Shailendra Mohan Singhal,BJP,38.5,20.6,Leaning
+Uttarakhand,63,KASHIPUR,GEN,Trilok Singh Cheema,BJP,50.6,True,Narendra Chand Singh,INC,47.0,3.6,Toss-up
+Uttarakhand,64,BAJPUR,SC,Yashpal Arya,INC,50.5,True,Rajesh Kumar,BJP,46.3,4.2,Toss-up
+Uttarakhand,65,GADARPUR,GEN,Premanand Mahajan,INC,60.4,False,Arvind Pandey,BJP,39.0,21.4,Leaning
+Uttarakhand,66,RUDRAPUR,GEN,Shiv Arora,BJP,55.4,True,Meena Sharma,INC,41.6,13.8,Leaning
+Uttarakhand,67,KICHHA,GEN,Tilak Raj Behar,INC,62.5,True,Rajesh Shukla,BJP,37.5,25.0,Leaning
+Uttarakhand,68,SITARGANJ,GEN,Saurabh Bahuguna,BJP,50.2,True,Navtej Pal Singh,INC,48.2,2.0,Toss-up
+Uttarakhand,69,NANAK MATTA,ST,Gopal Singh Rana,INC,61.6,True,Prem Singh Rana,BJP,38.2,23.4,Leaning
+Uttarakhand,70,KHATIMA,GEN,Bhuwan Chandra Kapri,INC,54.9,True,Pushkar Singh Dhami,BJP,44.8,10.1,Leaning

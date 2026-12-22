@@ -1,0 +1,6 @@
+State,Total_Seats,Majority_Needed,Predicted_Govt_Party,Party_Predicted_Seats,Majority,Chance_of_Majority_%,Best_Predicted_MLA,MLA_Party,MLA_Constituency,MLA_Seat_No,MLA_Win_Chance_%,MLA_Is_Sitting_MLA,MLA_Runner_Up,MLA_Runner_Up_Party
+Goa,40,21,BJP,27,Yes,28.4,Rohan Khaunte,BJP,PORVORIM,9,82.4,True,Vikas Ramchandra Prabhudesai,INC
+Manipur,60,31,BJP,24,No (hung assembly),7.9,Nongthombam Biren Singh,BJP,HEINGANG,2,87.0,True,Pangeijam Saratchandra Singh,INC
+Punjab,117,59,AAP,114,Yes,100.0,Dr. Jasbir Singh Sandhu,AAP,AMRITSAR WEST,16,95.8,True,Raj Kumar Verka,INC
+Uttar Pradesh,403,202,SP,219,Yes,0.1,Jay Mangal,BJP,MAHARAJGANJ,318,89.6,True,Nirmesh Mangal,IND
+Uttarakhand,70,36,INC,38,Yes,34.4,Pushkar Singh Dhami,BJP,CHAMPAWAT,55,76.0,True,Nirmala Gahtori,INC

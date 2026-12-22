@@ -1,0 +1,161 @@
+# MLA prediction model: every setting lives here (validated by mla_predict/config.py).
+# Paths are relative to the project folder. Environment variables override them:
+#   MLA_DATA_FILE, MLA_CANDIDATES_FILE, MLA_OUTPUT_DIR
+
+paths:
+  data_file: data/Elections_Master_5_States_2000_2026.xlsx
+  data_sheet: All_Candidates
+  candidates_file: data/candidates_next.csv      # optional real candidate list for the forecast election
+  output_dir: outputs
+
+# Output file names (inside output_dir). {year} is the forecast year.
+outputs:
+  prepared: cache/prepared.pkl
+  comparison_xlsx: model/model_comparison.xlsx
+  comparison_json: model/model_comparison.json
+  model_results_xlsx: model/model_results.xlsx
+  best_model: model/best_model.joblib
+  best_model_meta: model/best_model.json
+  best_model_sha256: model/best_model.joblib.sha256
+  predictions_xlsx: predictions_{year}.xlsx
+  predictions_csv: predictions_{year}.csv
+  state_best_csv: best_prediction_per_state_{year}.csv
+
+data:
+  states: []                    # empty = every state in the data file
+  general_contest: General      # the value of the Contest column for general elections
+  exclude_note_prefixes: ["Suspect:", "Vote counts missing", "Elected unopposed"]
+  party_alias: {NPEP: NPP, UKDP: UKKD, ADAL: "AD(S)", ADS: "AD(S)"}
+  independent_label: IND
+  default_month_general: 3      # month assumed when missing
+  default_month_bye: 9
+
+party_grouping:
+  # a party is named in the model once it has won at least this many seats in one earlier general election in
+  # the same state; every other party is grouped as OTHER (derived from the data, never a fixed list)
+  min_seats: 2
+  other_label: OTHER
+
+forecast:
+  year: null                    # null = the next general election after the latest one in the data
+  cycle_years: 5                # used only when year is null
+  month: 2
+  contenders_per_seat: 3        # top N of the last general election (plus a later by-election's top 2 and the sitting MLA)
+  bye_contenders: 2
+  simulations: 10000
+  top_factors: 6
+
+confidence:                     # lead (percentage points) of the top contender over the runner-up
+  leaning: 10                   # lead <= leaning -> Toss-up
+  likely: 30                    # lead <= likely -> Leaning, above -> Likely
+
+what_if:
+  min_swing: -10                # party vote-share swing (points) for the MLA dashboard what-if
+  max_swing: 10
+  step: 1
+
+backtest:
+  test_years: [2012, 2017, 2022]
+  min_train_elections: 1        # earlier general elections (with history) needed to test a year
+  min_history_elections: 1      # a state's first general elections in the data have no history and are not used
+
+model_choice:
+  metric: seat_accuracy         # best average over the back-tests
+  tie_breaker: log_loss         # lower is better
+  tie_tolerance: 0.0005
+
+tuning:
+  n_trials: 12                  # random-search trials per model (inside the training years only)
+  calibration_methods: [sigmoid, isotonic]
+
+seed: 42
+
+features:
+  numeric:
+    - age
+    - age_missing
+    - n_cand
+    - prev_contests
+    - prev_wins
+    - prev_win_rate
+    - won_last
+    - last_vote_share
+    - last_position
+    - years_since_last
+    - years_since_first
+    - is_sitting_mla
+    - is_sitting_mla_any_seat
+    - contested_seat_before
+    - won_seat_before
+    - contested_other_seat_last
+    - switched_party
+    - party_held_seat
+    - party_seat_vote_share_last
+    - party_state_seat_share_last
+    - party_state_vote_share_last
+    - party_state_vote_share_change
+    - party_district_vote_share_last
+    - party_largest_last
+    - party_contested_seat_last
+    - is_independent
+    - state_reelects_largest_rate
+    - largest_x_reelect_rate
+    - state_largest_kept_share_last
+    - seat_party_changes
+    - seat_holder_streak
+    - seat_last_margin
+    - seat_last_turnout
+    - seat_turnout_change
+    - party_largest_streak
+    - party_bye_swing
+    - projected_vote_share
+    - last_vote_share_gap
+    - party_seat_vote_share_last_gap
+    - party_state_vote_share_last_gap
+    - party_district_vote_share_last_gap
+    - projected_vote_share_gap
+  categorical: [state, party_group, sex, seat_type, party_type]
+
+models:
+  - name: Logistic regression (current, per state)
+    kind: logistic_regression
+    scope: per_state
+    current: true               # the model the portal used before this comparison
+    params: {alpha: 2.0, max_iter: 5000}
+    search: {}
+  - name: Logistic regression
+    kind: logistic_regression
+    scope: pooled
+    params: {max_iter: 5000}
+    search: {alpha: [0.1, 0.3, 1.0, 3.0, 10.0, 30.0]}
+  - name: Random forest
+    kind: random_forest
+    scope: pooled
+    params: {n_estimators: 300, n_jobs: -1}
+    search: {max_depth: [6, 8, 12, 16], min_samples_leaf: [5, 10, 20, 50], max_features: [0.3, 0.5, 0.7]}
+  - name: XGBoost classifier
+    kind: xgb_classifier
+    scope: pooled
+    params: {n_estimators: 300, tree_method: hist, n_jobs: -1}
+    search: {max_depth: [3, 4, 5, 6], learning_rate: [0.03, 0.05, 0.1], subsample: [0.7, 0.85, 1.0],
+             colsample_bytree: [0.6, 0.8, 1.0], min_child_weight: [1, 5, 10], reg_lambda: [1.0, 5.0, 10.0]}
+  - name: XGBoost ranker
+    kind: xgb_ranker
+    scope: pooled
+    params: {n_estimators: 300, tree_method: hist, n_jobs: -1, objective: "rank:pairwise"}
+    search: {max_depth: [3, 4, 5, 6], learning_rate: [0.03, 0.05, 0.1], subsample: [0.7, 0.85, 1.0],
+             colsample_bytree: [0.6, 0.8, 1.0], min_child_weight: [1, 5, 10]}
+  - name: HistGradientBoosting
+    kind: hist_gradient_boosting
+    scope: pooled
+    params: {max_iter: 300}
+    search: {learning_rate: [0.03, 0.05, 0.1], max_leaf_nodes: [7, 15, 31], min_samples_leaf: [20, 50, 100],
+             l2_regularization: [0.0, 1.0, 5.0]}
+  - name: Neural network (MLP)
+    kind: mlp
+    scope: pooled
+    params: {max_iter: 300, early_stopping: true, validation_fraction: 0.15, n_iter_no_change: 15}
+    search: {hidden_layer_sizes: [[64, 32], [128, 64], [64, 64, 32], [128, 64, 32]], alpha: [0.0001, 0.001, 0.01, 0.1],
+             learning_rate_init: [0.0005, 0.001, 0.003], batch_size: [128, 256]}
+
+baselines: [sitting_mla, party_held_seat]

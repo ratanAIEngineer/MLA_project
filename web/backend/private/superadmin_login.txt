@@ -1,0 +1,4 @@
+Super admin login for the MLA Election Predictor
+User ID: superadmin
+Password: UXBsQYQgj6W!Cq@AqX_b
+Store this in a password manager, then delete this file.

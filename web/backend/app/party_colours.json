@@ -1,0 +1,6 @@
+{
+  "_note": "One colour per party, used by every chart, badge and map. Soft tones of one family; parties not listed use 'Others'. Badge text switches to dark ink on light colours.",
+  "BJP": "#F6AD55", "SP": "#F28B82", "AAP": "#4FD1C5", "INC": "#63B3ED", "BSP": "#9FA8F2", "SAD": "#F6D860",
+  "NPP": "#C3A6F5", "NPF": "#7FD4BE", "JD(U)": "#8FD694", "MAG": "#F4A6CD",
+  "Others": "#CBD5E1"
+}

@@ -1,0 +1,10 @@
+# model (python main.py installs these into .venv); versions pinned, update deliberately and re-run the checks
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+openpyxl==3.1.5
+scikit-learn==1.10.0
+xgboost==3.5.0
+joblib==1.6.0
+pydantic==2.14.4
+PyYAML==6.0.5

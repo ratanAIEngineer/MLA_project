@@ -1,0 +1,37 @@
+# pre-commit install   (then the hooks run on every commit;  pre-commit run --all-files  runs them now)
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: end-of-file-fixer
+        exclude: ^web/frontend/public/
+      - id: trailing-whitespace
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: check-yaml
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        args: [--baseline, .secrets.baseline]
+        exclude: (package-lock\.json|\.secrets\.baseline)$
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff (lint)
+        entry: .venv/Scripts/python -m ruff check
+        language: system
+        types: [python]
+        exclude: ^web/
+      - id: ruff-format
+        name: ruff (format)
+        entry: .venv/Scripts/python -m ruff format --check
+        language: system
+        types: [python]
+        files: ^mla_predict/
+      - id: mypy
+        name: mypy (strict, mla_predict)
+        entry: .venv/Scripts/python -m mypy
+        language: system
+        pass_filenames: false
+        files: ^mla_predict/
